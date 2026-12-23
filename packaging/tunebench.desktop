@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TuneBench
+Comment=ECU tuning
+Comment[pl]=Strojenie sterownika silnika
+Exec=tunebench %f
+Icon=tunebench
+Terminal=false
+Categories=Development;Engineering;

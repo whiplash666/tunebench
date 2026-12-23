@@ -1,0 +1,546 @@
+# The app's own texts: English<TAB>Polish. {} marks a gap filled in by the program.
+File	Plik
+Options	Opcje
+Data Logging	Zapis danych
+Communications	Komunikacja
+Tools	Narzędzia
+Help	Pomoc
+Search	Szukaj
+Search…	Szukaj…
+Nothing by that name.	Nie ma nic o tej nazwie.
+New tune	Nowa mapa
+Open tune…   Ctrl+O	Otwórz mapę…   Ctrl+O
+Save tune   Ctrl+S	Zapisz mapę   Ctrl+S
+Save tune as…	Zapisz mapę jako…
+Close the .msq file	Zamknij plik .msq
+Export open table as CSV…	Eksportuj otwartą tablicę do CSV…
+Import CSV into open table…	Importuj CSV do otwartej tablicy…
+Exit	Zakończ
+Show 3D view beside tables	Pokazuj widok 3D obok tablic
+Reset gauge cluster	Przywróć domyślne zegary
+Language	Język
+Stop log   F5	Zatrzymaj zapis   F5
+Start log   F5	Rozpocznij zapis   F5
+Save log…	Zapisz log…
+Open log…	Otwórz log…
+Disconnect from the real engine	Rozłącz z silnikiem
+Connect to a real engine…	Połącz z silnikiem…
+Practice engine: go offline	Silnik ćwiczebny: rozłącz
+Practice engine: connect	Silnik ćwiczebny: połącz
+Burn   Ctrl+B	Wgraj (Burn)   Ctrl+B
+Restart practice engine (drops unburned changes)	Restart silnika ćwiczebnego (porzuca niewgrane zmiany)
+Tune file (.msq)	Plik mapy (.msq)
+Tune Analyze Live (auto-tune)	Strojenie na żywo (auto-tune)
+Log viewer	Przeglądarka logów
+How to use	Jak używać
+Setup	Konfiguracja
+Fuel	Paliwo
+Ignition	Zapłon
+Cranking	Rozruch
+Idle	Bieg jałowy
+Advanced	Zaawansowane
+View	Widok
+Sensors	Czujniki
+Controller	Sterownik
+CAN-bus	CAN-bus
+Tables	Tablice
+All settings	Wszystkie ustawienia
+Tune information	Informacje o mapie
+Engine constants…	Stałe silnika…
+Cooling fan…	Wentylator chłodnicy…
+VE table	Tablica VE
+AFR target table	Tablica docelowego AFR
+O2 sensor correction…	Korekcja z sondy O2…
+Ignition advance table	Tablica wyprzedzenia zapłonu
+Rev limiter…	Ogranicznik obrotów…
+Cranking pulse width…	Dawka rozruchowa…
+Warmup enrichment…	Wzbogacenie przy rozgrzewaniu…
+Idle speed target…	Docelowe obroty jałowe…
+Acceleration enrichment…	Wzbogacenie przy przyspieszaniu…
+Engine constants	Stałe silnika
+Cooling fan	Wentylator chłodnicy
+O2 sensor correction	Korekcja z sondy O2
+Rev limiter	Ogranicznik obrotów
+Cranking pulse width	Dawka rozruchowa
+Warmup enrichment	Wzbogacenie przy rozgrzewaniu
+Idle speed target	Docelowe obroty jałowe
+Acceleration enrichment	Wzbogacenie przy przyspieszaniu
+Gauge Cluster	Zegary
+Graphing & Logging	Wykresy i logi
+Tune Analyze Live	Strojenie na żywo
+Tune File: {}{}	Plik mapy: {}{}
+ (unsaved)	 (niezapisane)
+{} Ready{}	{} — gotowe{}
+Online: {}. Click to disconnect.	Połączono: {}. Kliknij, aby rozłączyć.
+engine computer	sterownik silnika
+Connecting… Click to stop.	Łączenie… Kliknij, aby przerwać.
+Online (practice engine). Click to go offline.	Połączono (silnik ćwiczebny). Kliknij, aby rozłączyć.
+Offline. Click to connect the practice engine.	Rozłączono. Kliknij, aby podłączyć silnik ćwiczebny.
+Logging {} s	Zapis {} s
+Real engine on {}: read only, nothing is sent to it.	Silnik na {}: tylko odczyt, nic nie jest wysyłane.
+Disconnect	Rozłącz
+Practice engine (not your .msq):	Silnik ćwiczebny (nie Twój .msq):
+Practice engine:	Silnik ćwiczebny:
+Ignition on	Zapłon włączony
+Drive for me	Jedź za mnie
+Throttle	Gaz
+Saved	Zapisane
+Unsaved changes	Niezapisane zmiany
+Burned	Wgrane
+Not Burned	Niewgrane
+Not Running	Silnik stoi
+Running	Silnik pracuje
+Not Cranking	Bez rozruchu
+Warmup OFF	Rozgrzewanie wył.
+Warmup ON	Rozgrzewanie wł.
+Accel OFF	AE wył.
+Accel ON	AE wł.
+O2 Open Loop	O2 pętla otwarta
+O2 Closed Loop	O2 pętla zamknięta
+Fan OFF	Went. wył.
+Fan ON	Went. wł.
+Rev Limit OFF	Limit obr. wył.
+Rev Limit ON	Limit obr. wł.
+No Knock	Bez stuku
+Knock	Stuk!
+Read Only	Tylko odczyt
+Practice Engine	Silnik ćwiczebny
+Not Connected	Brak połączenia
+Connecting…	Łączenie…
+{} · right-click to change	{} · prawy przycisk, aby zmienić
+Show on this gauge:	Pokaż na tym zegarze:
+3D View	Widok 3D
+Not the engine's own table	To nie jest tablica silnika
+Engine not running.	Silnik nie pracuje.
+Close	Zamknij
+Burn	Wgraj (Burn)
+{} rpm, {} kPa → {} {}   ·   AFR {} (target {})	{} obr/min, {} kPa → {} {}   ·   AFR {} (cel {})
+■ Stop log	■ Zatrzymaj zapis
+● Start log	● Rozpocznij zapis
+Back to my recording	Wróć do mojego zapisu
+Recording	Bieżący zapis
+{}: {} s, {} rows	{}: {} s, {} wierszy
+Show:	Pokaż:
+Time across:	Zakres czasu:
+Whole log	Cały log
+Jump to end	Na koniec
+Drag to move back and forth · scroll to zoom	Przeciągnij, aby przewijać · kółko: powiększenie
+No data yet. Press “Start log” to record, or open a saved log.	Brak danych. Naciśnij „Rozpocznij zapis” albo otwórz zapisany log.
+{} to {}	{} do {}
+Drag to turn · scroll to zoom · double-click to reset	Przeciągnij: obrót · kółko: powiększenie · dwuklik: reset
+Opened {}.{}	Otwarto {}.{}
+ No definition file was found for it.	 Nie znaleziono dla niego pliku definicji.
+ {} things to check.	 Rzeczy do sprawdzenia: {}.
+Saved {}	Zapisano {}
+Choose the rusEFI definition file first.	Najpierw wybierz plik definicji rusEFI.
+Connecting to {}…	Łączenie z {}…
+Connected to {}. Reading only.	Połączono z {}. Tylko odczyt.
+The real engine is read only: nothing is sent to it.	Prawdziwy silnik jest tylko do odczytu: nic nie jest do niego wysyłane.
+Connect to the engine computer before burning.	Połącz ze sterownikiem przed wgraniem.
+Burned: the engine computer will keep these settings.	Wgrane: sterownik zapamięta te ustawienia.
+Started a new tune.	Utworzono nową mapę.
+Could not save: {}	Nie udało się zapisać: {}
+Tune files	Pliki map
+MegaSquirt / rusEFI / Speeduino tune (.msq)	Mapa MegaSquirt / rusEFI / Speeduino (.msq)
+Practice engine tune (.tune)	Mapa silnika ćwiczebnego (.tune)
+Spreadsheet (CSV)	Arkusz (CSV)
+Tune file	Plik mapy
+ECU definition	Definicja ECU
+rusEFI definition	Definicja rusEFI
+Definition loaded.	Wczytano definicję.
+Could not open the file: {}	Nie udało się otworzyć pliku: {}
+Opened {}. Burn to make it permanent.	Otwarto {}. Wgraj, aby zapisać na stałe.
+Exported the {}.	Wyeksportowano: {}.
+Could not export: {}	Nie udało się wyeksportować: {}
+Imported into the {}.	Zaimportowano do: {}.
+Saved the log to {}	Zapisano log do {}
+Could not save the log: {}	Nie udało się zapisać logu: {}
+Logging stopped. Open the Log viewer to look at it or save it.	Zapis zatrzymany. Otwórz przeglądarkę logów, aby go obejrzeć lub zapisać.
+Connect before starting a log.	Połącz przed rozpoczęciem zapisu.
+Started a new log (the previous unsaved one was replaced).	Rozpoczęto nowy log (poprzedni, niezapisany, został zastąpiony).
+Restarted with the last burned settings.	Uruchomiono ponownie z ostatnio wgranymi ustawieniami.
+Save your changes before opening another file.	Zapisz zmiany przed otwarciem innego pliku.
+The CSV needs a header row plus {} rows of {} numbers.	CSV wymaga wiersza nagłówka oraz {} wierszy po {} liczb.
+Engine load (as the engine reports it)	Obciążenie (jak podaje silnik)
+MAP (kPa)	MAP (kPa)
+Throttle (%)	Przepustnica (%)
+This file has no fuel table that auto-tune can use.	W tym pliku nie ma tablicy paliwa dla auto-tune.
+The fuel table's axes in this file do not count upwards, so auto-tune cannot use it.	Osie tablicy paliwa w tym pliku nie rosną, więc auto-tune nie może jej użyć.
+■ Stop auto-tune	■ Zatrzymaj auto-tune
+▶ Start auto-tune	▶ Start auto-tune
+Put the table back	Przywróć tablicę
+Undo everything auto-tune changed in this session	Cofnij wszystko, co auto-tune zmienił w tej sesji
+Unlock all cells	Odblokuj wszystkie komórki
+Cell change resistance:	Opór zmian komórek:
+Largest cell change:	Największa zmiana komórki:
+Wait until coolant	Czekaj na temp. cieczy
+Cells changed: {}	Zmienione komórki: {}
+Samples used: {}	Użyte próbki: {}
+Table updates in {} s	Aktualizacja tablicy za {} s
+Red cells got more fuel, blue cells less. Brighter in the small map means more time spent there. Click a cell to lock it.	Czerwone komórki dostały więcej paliwa, niebieskie mniej. Jaśniej na małej mapie = więcej czasu w tym miejscu. Kliknij komórkę, aby ją zablokować.
+Time spent in each cell	Czas spędzony w komórkach
+Works with the practice engine. To tune from a real engine, open its .msq file first.	Działa z silnikiem ćwiczebnym. Aby stroić z prawdziwego, otwórz najpierw jego plik .msq.
+Keep changes, new session	Zachowaj zmiany, nowa sesja
+AFR {} · target {}	AFR {} · cel {}
+Auto-tune needs the definition (.ini) file that belongs to this tune, to know what the numbers mean.	Auto-tune potrzebuje pliku definicji (.ini) tej mapy, aby wiedzieć, co oznaczają liczby.
+Choose definition file…	Wybierz plik definicji…
+Reads your engine and corrects the fuel table in {}. Nothing is sent to the engine.	Odczytuje Twój silnik i poprawia tablicę paliwa w {}. Nic nie jest wysyłane do silnika.
+Before you start, the file must hold the same fuel table the engine is running. When you are done: stop, save the file (File menu), load it into the engine with your usual tuning program, then press “Loaded into engine”.	Przed startem plik musi mieć tę samą tablicę paliwa co silnik. Na koniec: zatrzymaj, zapisz plik (menu Plik), wgraj go do silnika swoim programem, potem naciśnij „Wgrane do silnika”.
+Connect your engine…	Połącz silnik…
+This file is for a MegaSquirt computer. Only Speeduino and rusEFI engines can be read, so auto-tune cannot run with it.	Ten plik jest dla sterownika MegaSquirt. Odczytywać można tylko Speeduino i rusEFI, więc auto-tune z nim nie zadziała.
+The engine says it runs “{}”, but this file is for “{}”. Check this is the right file.	Silnik zgłasza „{}”, a plik jest dla „{}”. Sprawdź, czy to właściwy plik.
+The table's load axis is:	Oś obciążenia tablicy:
+choose one	wybierz
+Skip readings where the engine's fuel value does not match the file	Pomijaj odczyty, gdy wartość paliwa silnika nie zgadza się z plikiem
+Choose the table's load axis first	Najpierw wybierz oś obciążenia tablicy
+Connect your engine first	Najpierw połącz silnik
+Loaded into engine: new session	Wgrane do silnika: nowa sesja
+ · fuel value: engine {}, file {}	 · wartość paliwa: silnik {}, plik {}
+Engine speed (rpm)	Obroty (obr/min)
+Load	Obciążenie
+Your definition file also leaves readings out when: {}.	Twój plik definicji pomija też odczyty, gdy: {}.
+ (not read, so not applied)	 (brak odczytu, więc pominięte)
+Filtered: engine speed (definition file)	Odrzucone: obroty (plik definicji)
+Filtered: coolant (definition file)	Odrzucone: temp. cieczy (plik definicji)
+Filtered: throttle position (definition file)	Odrzucone: przepustnica (plik definicji)
+Filtered: battery voltage (definition file)	Odrzucone: napięcie akumulatora (plik definicji)
+Filtered: manifold pressure (definition file)	Odrzucone: ciśnienie w kolektorze (plik definicji)
+Filtered: fuel pulse (definition file)	Odrzucone: impuls wtrysku (plik definicji)
+Filtered: throttle moving (definition file)	Odrzucone: ruch przepustnicy (plik definicji)
+Filtered: outside the table (definition file)	Odrzucone: poza tablicą (plik definicji)
+Very Easy	Bardzo mały
+Easy	Mały
+Normal	Normalny
+Hard	Duży
+Very Hard	Bardzo duży
+Stopped	Zatrzymany
+Waiting for data	Czekam na dane
+Tuning	Stroję
+Filtered: a needed reading is missing	Odrzucone: brakuje potrzebnego odczytu
+Filtered: engine speed too low	Odrzucone: za niskie obroty
+Filtered: coolant below the minimum	Odrzucone: ciecz poniżej minimum
+Filtered: acceleration enrichment	Odrzucone: wzbogacenie przy przyspieszaniu
+Filtered: rev limiter	Odrzucone: ogranicznik obrotów
+Filtered: overrun fuel cut	Odrzucone: odcięcie paliwa przy hamowaniu
+Filtered: O2 reading out of range	Odrzucone: odczyt O2 poza zakresem
+Filtered: the engine's own fuel value does not match this table	Odrzucone: wartość paliwa silnika nie zgadza się z tą tablicą
+Filtered: no history that far back yet	Odrzucone: jeszcze brak historii
+Engine and injectors	Silnik i wtryskiwacze
+Connect to a real engine	Połącz z prawdziwym silnikiem
+Cranking fuel	Paliwo rozruchowe
+Drag a point, or drag or double-click a number.	Przeciągnij punkt albo przeciągnij lub kliknij dwukrotnie liczbę.
+Cylinders	Cylindry
+Engine size	Pojemność silnika
+Injector flow (each)	Wydatek wtryskiwacza (jednego)
+Injector opening delay	Opóźnienie otwarcia wtryskiwacza
+Squirts per engine cycle	Wtrysków na cykl silnika
+Stoichiometric AFR	AFR stechiometryczne
+Required fuel	Paliwo wymagane (Req Fuel)
+Redline	Czerwone pole
+These figures give a required fuel of {} ms.	Z tych danych wychodzi Req Fuel {} ms.
+Use it	Użyj
+Soft limit (retard timing)	Miękki limit (cofnięcie zapłonu)
+Timing removed	Cofnięcie
+Hard limit (cut fuel)	Twardy limit (odcięcie paliwa)
+Switch on at	Włącz przy
+Switch off at	Wyłącz przy
+Closed loop	Pętla zamknięta
+Correct fuel using the O2 sensor	Koryguj paliwo sondą O2
+Largest correction	Największa korekta
+Only when coolant above	Tylko gdy ciecz powyżej
+Extra fuel	Dodatkowe paliwo
+When throttle moves faster than	Gdy przepustnica porusza się szybciej niż
+fuel %	paliwo %
+Engine computer	Sterownik silnika
+The app only reads. It cannot change anything on the engine.	Program tylko odczytuje. Nie może niczego zmienić w silniku.
+Connect with the engine off: opening the cable restarts some boards.	Łącz przy zgaszonym silniku: otwarcie kabla restartuje niektóre płytki.
+rusEFI also needs the definition file of its firmware, rusefi.ini.	rusEFI potrzebuje też pliku definicji swojego firmware, rusefi.ini.
+It is on the small drive the board shows when plugged in over USB.	Jest na małym dysku, który płytka pokazuje po podłączeniu przez USB.
+none chosen	nie wybrano
+Port	Port
+none found	nie znaleziono
+Look again	Szukaj ponownie
+Connect	Połącz
+Cancel	Anuluj
+Gauges: right-click a dial to show something else on it.	Zegary: prawy przycisk na zegarze pozwala wybrać inną wartość.
+Tables: click or drag to select cells. A typed number fills several cells at once; one cell waits for Enter.	Tablice: kliknij lub przeciągnij, aby zaznaczyć. Wpisana liczba wypełnia od razu kilka komórek; jedna czeka na Enter.
+Arrows (+ Shift)	Strzałki (+ Shift)
+Move (extend) the selection	Przesuń (rozszerz) zaznaczenie
+One step up / down (also q / w); with Ctrl five steps	Krok w górę / w dół (też q / w); z Ctrl pięć kroków
+Raise / lower by 5 %	Zwiększ / zmniejsz o 5 %
+Set to, add, subtract or multiply by a number you give	Ustaw, dodaj, odejmij lub pomnóż przez podaną liczbę
+Blend between the four corners	Interpoluj między czterema rogami
+Blend across each row / down each column	Interpoluj w wierszach / w kolumnach
+Smooth (right-click the button to set how strongly)	Wygładź (prawy przycisk ustawia siłę)
+Copy the top left cell up and to the right	Skopiuj lewą górną komórkę w górę i w prawo
+Copy and paste cells	Kopiuj i wklej komórki
+Undo and redo	Cofnij i ponów
+Save and open a tune	Zapisz i otwórz mapę
+Start or stop logging	Start / stop zapisu
+Open tune also reads .msq files. The definition file for their firmware gives names, limits and menus.	„Otwórz mapę” czyta też pliki .msq. Plik definicji ich firmware daje nazwy, limity i menu.
+A practice engine is built in. Communications can also read a real Speeduino or rusEFI (read only).	Wbudowany jest silnik ćwiczebny. W menu Komunikacja można też odczytywać Speeduino lub rusEFI (tylko odczyt).
+The tune has changes that are not saved to a file.	Mapa ma zmiany niezapisane w pliku.
+Save first	Najpierw zapisz
+Discard changes	Porzuć zmiany
+Engine Constants	Stałe silnika
+ℹ Tune information	ℹ Informacje o mapie
+☰ All settings	☰ Wszystkie ustawienia
+Tables ({})	Tablice ({})
+Curves ({})	Krzywe ({})
+Settings pages ({})	Strony ustawień ({})
+This table is not in the file.	Tej tablicy nie ma w pliku.
+The axis values are not known without the definition file, so cells are numbered.	Bez pliku definicji nie znamy wartości osi, więc komórki są numerowane.
+Edit axis values	Edytuj wartości osi
+{} rpm, {} kPa → {}	{} obr/min, {} kPa → {}
+not in this file	brak w tym pliku
+Open the definition file to change this.	Otwórz plik definicji, aby to zmienić.
+Open table ({} × {})	Otwórz tablicę ({} × {})
+{} values	{} wartości
+{} of {} settings. Type in the search box on the left to narrow them.	{} z {} ustawień. Wpisz w polu szukania po lewej, aby zawęzić.
+Firmware signature	Sygnatura firmware
+Firmware	Firmware
+File format	Format pliku
+Last saved by	Ostatnio zapisane przez
+Saved on	Zapisano
+Project options	Opcje projektu
+Definition file	Plik definicji
+None found: values show under their internal names, with no limits.	Brak: wartości mają nazwy wewnętrzne i nie mają limitów.
+Check these ({})	Do sprawdzenia ({})
+Tune comment	Komentarz do mapy
+{} settings, {} changed since the last save.	Ustawień: {}, zmienionych od ostatniego zapisu: {}.
+Undo all changes	Cofnij wszystkie zmiany
+stored as {} ms	zapisane jako {} ms
+Required fuel calculator	Kalkulator Req Fuel
+Air/fuel ratio	Mieszanka (AFR)
+Use {} ms	Użyj {} ms
+Enter engine size, injector flow and air/fuel ratio.	Podaj pojemność, wydatek wtryskiwacza i AFR.
+Control algorithm	Algorytm sterowania
+Injector staging	Praca wtryskiwaczy
+Engine stroke	Suw silnika
+Number of cylinders	Liczba cylindrów
+Injector port type	Typ portu wtrysku
+Number of injectors	Liczba wtryskiwaczy
+Engine type	Typ silnika
+Open table: {}	Otwórz tablicę: {}
+Drag a point up or down, or drag or double-click a number.	Przeciągnij punkt w górę lub dół albo przeciągnij / kliknij dwukrotnie liczbę.
+Set selected cells to:	Ustaw zaznaczone komórki na:
+Increase selected cells by:	Zwiększ zaznaczone komórki o:
+Decrease selected cells by:	Zmniejsz zaznaczone komórki o:
+Multiply selected cells by (1.2 = raise by 20 %):	Pomnóż zaznaczone komórki przez (1.2 = +20 %):
+Smoothing factor, 0.0 to 1.0 (higher smooths more):	Siła wygładzania, 0.0 do 1.0 (więcej = mocniej):
+Table	Tablica
+OK	OK
+Set to  =	Ustaw  =
+Add  +	Dodaj  +
+Subtract  −	Odejmij  −
+Scale  ×	Pomnóż  ×
+1.05 means 5 % more	1.05 oznacza 5 % więcej
+Keys: , and . step once, with Ctrl five times; Shift changes by 5 %	Klawisze: , i . o krok, z Ctrl pięć razy; Shift o 5 %
+Interpolate  /	Interpoluj  /
+Across  H	Wiersze  H
+Blend each row between its two ends	Interpoluj każdy wiersz między końcami
+Down  V	Kolumny  V
+Blend each column between its two ends	Interpoluj każdą kolumnę między końcami
+Smooth  S	Wygładź  S
+Soften steps. Right-click to set how strongly	Złagodź skoki. Prawy przycisk ustawia siłę
+Fill  F	Wypełnij  F
+Undo	Cofnij
+Redo	Ponów
+typing {}  (Enter to apply)	wpisujesz {}  (Enter zatwierdza)
+This file has no column named Time, so it is not a log I can read.	W pliku nie ma kolumny Time, więc to nie jest log, który umiem odczytać.
+The log has no data rows.	Log nie ma wierszy z danymi.
+This .msq file is damaged ({}).	Ten plik .msq jest uszkodzony ({}).
+This is not an .msq tune file.	To nie jest plik mapy .msq.
+This .msq file holds no settings.	Ten plik .msq nie ma żadnych ustawień.
+Lost the connection: {}	Utracono połączenie: {}
+Nothing answered. Check the port, the cable and that the engine computer has power.	Brak odpowiedzi. Sprawdź port, kabel i zasilanie sterownika.
+The engine computer stopped answering.	Sterownik przestał odpowiadać.
+This says it is “{}”, not a Speeduino. Choose the right type.	Urządzenie zgłasza „{}”, to nie Speeduino. Wybierz właściwy typ.
+The definition file does not match. The engine computer runs “{}”; the file is for “{}”.	Plik definicji nie pasuje. Sterownik ma „{}”, a plik jest dla „{}”.
+Could not use {}: {}	Nie można użyć {}: {}
+Not allowed to use {}. On Linux your user account must be in the “dialout” group.	Brak dostępu do {}. W Linuksie konto musi być w grupie „dialout”.
+Could not open {}: {}	Nie można otworzyć {}: {}
+This definition file is not for rusEFI.	Ten plik definicji nie jest dla rusEFI.
+This is not a rusEFI definition file (usually called rusefi.ini).	To nie jest plik definicji rusEFI (zwykle rusefi.ini).
+This is not an ECU definition file: it lists no settings.	To nie jest plik definicji ECU: nie zawiera ustawień.
+Cylinders divided by squirts per cycle must be a whole number.	Cylindry podzielone przez liczbę wtrysków na cykl muszą dawać liczbę całkowitą.
+With alternating injection, squirts per cycle must be even.	Przy wtrysku naprzemiennym liczba wtrysków na cykl musi być parzysta.
+Fuel (VE) table	Tablica paliwa (VE)
+Target air/fuel ratio table	Tablica docelowego AFR
+Untitled tune	Mapa bez nazwy
+This is not a tune file ({}).	To nie jest plik mapy ({}).
+The tune file is damaged: a table or curve has the wrong shape.	Plik mapy uszkodzony: tablica lub krzywa ma zły rozmiar.
+Signatures do not match. This tune is for "{}" but the definition is for "{}". Check every value.	Sygnatury się różnią. Mapa jest dla „{}”, a definicja dla „{}”. Sprawdź każdą wartość.
+{}: size did not match, so the values were {} from {}×{} to {}×{}.	{}: rozmiar się nie zgadzał, więc wartości {} z {}×{} na {}×{}.
+copied across	skopiowano
+rescaled	przeskalowano
+{}: {} values in the file, {} expected. Kept as in the file.	{}: w pliku {} wartości, oczekiwano {}. Zostawiono jak w pliku.
+{}: a value is {} the allowed {}. Kept as in the file.	{}: wartość {} dozwolonej {}. Zostawiono jak w pliku.
+above	powyżej
+below	poniżej
+{}: "{}" is not a choice in this firmware.	{}: „{}” nie jest opcją w tym firmware.
+Units differed, so these were converted and will be saved converted: {}.	Jednostki się różniły, więc przeliczono i tak zostanie zapisane: {}.
+Engine speed	Obroty silnika
+Manifold pressure	Ciśnienie w kolektorze
+Throttle position	Położenie przepustnicy
+AFR target	Docelowe AFR
+Coolant temp	Temp. cieczy
+Intake air temp	Temp. dolotu
+Ignition advance	Wyprzedzenie zapłonu
+Pulse width	Czas wtrysku
+Injector duty	Wypełnienie wtrysku
+Battery	Akumulator
+VE in use	Bieżące VE
+O2 correction	Korekcja O2
+Accel enrichment	Wzbogacenie AE
+Dwell	Ładowanie cewki
+COOLANT	CIECZ
+INTAKE	DOLOT
+ADVANCE	ZAPŁON
+BATTERY	AKU
+DUTY	WYPEŁN.
+O2 CORR	KOR. O2
+WARMUP	ROZGRZ.
+DWELL	CEWKA
+AFR TGT	CEL AFR
+deg	st.
+yes	tak
+no	nie
+true	tak
+false	nie
+Yes	Tak
+No	Nie
+On	Wł.
+Off	Wył.
+on	wł.
+off	wył.
+Enabled	Włączone
+Disabled	Wyłączone
+enabled	włączone
+disabled	wyłączone
+None	Brak
+NONE	BRAK
+Default	Domyślne
+Manual	Ręczny
+Automatic	Automatyczny
+Sequential	Sekwencyjny
+Batch	Grupowy
+Simultaneous	Jednoczesny
+Single Point	Jednopunktowy
+Wasted Spark	Wasted Spark
+Individual Coils	Osobne cewki
+Single Coil	Jedna cewka
+Fixed	Stały
+Dynamic	Dynamiczny
+Open Loop	Pętla otwarta
+Closed Loop	Pętla zamknięta
+Speed Density	Speed Density
+Four Stroke	Czterosuw
+Two Stroke	Dwusuw
+Rising	Narastające
+Falling	Opadające
+Both	Oba
+Inverted	Odwrócony
+Advance	Wyprzedzenie
+Retard	Opóźnienie
+Below	Poniżej
+Above	Powyżej
+INVALID	NIEPRAWIDŁOWE
+degrees	stopnie
+mSec	ms
+deg C	°C
+sec	s
+seconds	s
+count	szt.
+volts	V
+value	wartość
+val	wart.
+level	poziom
+mult	mnożnik
+error	błąd
+percent	%
+compressed data	dane skompresowane
+Channel 1	Kanał 1
+code	kod
+ratio	stosunek
+disable	wyłącz
+Full	Pełny
+Metric	Metryczne
+Imperial	Imperialne
+Simple	Prosty
+Linear	Liniowy
+Low	Niski
+High	Wysoki
+Open Project…	Otwórz projekt…
+Open Project	Otwórz projekt
+Close the project	Zamknij projekt
+Look In:	Szukaj w:
+Up one level	Poziom wyżej
+Home folder	Folder domowy
+File Name:	Nazwa pliku:
+Files of Type:	Pliki typu:
+Tuning projects	Projekty strojenia
+Select	Wybierz
+No valid project found in: {}	Nie znaleziono poprawnego projektu w: {}
+The project has no tune file: {}	Projekt nie ma pliku mapy: {}
+Opened project {}.	Otwarto projekt {}.
+Could not keep a restore point: {}	Nie udało się zapisać punktu przywracania: {}
+Save	Zapisz
+Offline. Click to connect to the engine computer.	Rozłączono. Kliknij, aby połączyć ze sterownikiem.
+Waiting for the engine computer: plug in the cable or the Bluetooth adapter.	Czekam na sterownik: podłącz kabel lub adapter Bluetooth.
+{} is busy: close other programs using it, or replug the adapter.	{} jest zajęty: zamknij inne programy, które go używają, albo wyjmij i włóż adapter.
+The buttons are greyed out: this app does not send commands to the engine computer.	Przyciski są wyszarzone: ten program nie wysyła poleceń do sterownika.
+Connected to {}.	Połączono z {}.
+Real engine on {}.	Prawdziwy silnik na {}.
+Burn to ECU…	Wgraj do ECU…
+Burn to the engine computer…   Ctrl+B	Wgraj do sterownika…   Ctrl+B
+Burn to the engine computer	Wgrywanie do sterownika
+Reading the engine computer's settings…	Czytam ustawienia sterownika…
+Writing. Do not switch off or unplug anything.	Zapisuję. Niczego nie wyłączaj ani nie odłączaj.
+Settings that differ from the engine computer: {}	Ustawienia różne od tych w sterowniku: {}
+A wrong tune can damage the engine. Burn only with the engine stopped.	Błędny tune może uszkodzić silnik. Wgrywaj tylko przy zgaszonym silniku.
+The present settings are first saved in the restorePoints folder.	Obecne ustawienia zostaną najpierw zapisane w folderze restorePoints.
+{}: {} values	{}: zmienionych wartości: {}
+Open the definition file of this tune first.	Najpierw otwórz plik definicji tego tune'a.
+This definition file says nothing about burning.	Ten plik definicji nie opisuje wypalania.
+{}: does not fit in its memory page.	{}: nie mieści się na swojej stronie pamięci.
+{}: cannot work out its scale.	{}: nie da się wyliczyć skali.
+{}: the file's value cannot be stored in the engine computer.	{}: wartości z pliku nie da się zapisać w sterowniku.
+The engine computer's memory was not read in full.	Nie udało się odczytać całej pamięci sterownika.
+{}: shares memory with another setting that says otherwise.	{}: współdzieli pamięć z innym ustawieniem o innej wartości.
+The engine computer did not answer. Nothing was burned.	Sterownik nie odpowiedział. Nic nie wypalono.
+The engine is turning. Stop it before burning.	Silnik się obraca. Zgaś go przed wgraniem.
+The engine computer's settings changed meanwhile. Nothing was written.	Ustawienia w sterowniku w międzyczasie się zmieniły. Nic nie zapisano.
+The burn was not confirmed. Read the settings again before starting the engine.	Wypalenie nie zostało potwierdzone. Przed uruchomieniem silnika odczytaj ustawienia ponownie.
+The written values did not read back. The old ones were restored; nothing was burned.	Zapisane wartości nie zgadzają się przy odczycie. Przywrócono stare, nic nie wypalono.
+Writing failed and the old values may not be back. Switch the engine computer off and on before starting the engine.	Zapis się nie udał i stare wartości mogły nie wrócić. Przed uruchomieniem silnika wyłącz i włącz sterownik.
+The link was lost while burning. Read the settings again before starting the engine.	Zerwano połączenie podczas wgrywania. Przed uruchomieniem silnika odczytaj ustawienia ponownie.
+The tune, its definition file and the engine computer must carry the same signature.	Tune, plik definicji i sterownik muszą mieć tę samą sygnaturę.
+The engine computer already holds these values.	Sterownik ma już te wartości.
+Could not keep a copy of the engine computer's settings, so nothing was burned: {}	Nie udało się zapisać kopii ustawień sterownika, więc nic nie wypalono: {}
+Saved to the file only: the engine computer is not connected.	Zapisano tylko do pliku: sterownik nie jest połączony.
+Test buttons work while a rusEFI is connected; the others stay greyed out.	Przyciski testów działają przy połączonym rusEFI; pozostałe są wyszarzone.
+The engine is turning, so the test was not started.	Silnik się obraca, więc testu nie uruchomiono.
+The engine computer did not answer. The test was not started.	Sterownik nie odpowiedział. Testu nie uruchomiono.
+The engine computer did not confirm the command.	Sterownik nie potwierdził polecenia.
+Command sent.	Polecenie wysłane.
+This definition file has no message for that button.	Ten plik definicji nie ma polecenia dla tego przycisku.
+Connect to the engine computer first.	Najpierw połącz się ze sterownikiem.
+Tests really fire injectors and coils and run the pump and starter. This can start a fire or move the vehicle.	Testy naprawdę uruchamiają wtryski i cewki, pompę i rozrusznik. Może to spowodować pożar albo ruszenie pojazdu.
+Neutral gear, no spilt fuel or vapour, spark plugs fitted or earthed, hands clear.	Bieg jałowy, żadnego rozlanego paliwa ani oparów, świece wkręcone lub uziemione, ręce z daleka.
+After this yes, test buttons act at once until you disconnect.	Po tej zgodzie przyciski testów działają od razu, aż do rozłączenia.
+I accept the risk	Akceptuję ryzyko
+{}: {} events	{}: zdarzeń: {}
+Waiting for trigger events. Turn the engine or start the trigger simulator.	Czekam na zdarzenia z triggera. Zakręć silnikiem albo włącz symulator.
+Composite Logger	Logger composite
+Primary Tooth Time Logger	Logger zębów (trigger główny)
+Trigger:	Trigger:
+connect to a rusEFI to use its trigger loggers	połącz się z rusEFI, aby użyć loggerów triggera
+■ Stop trigger logger	■ Zatrzymaj logger triggera
+Save trigger log (CSV)…	Zapisz log triggera (CSV)…
+Back to the datalog	Wróć do logu danych
+All channels ({})	Wszystkie kanały ({})
+Save full log ({} rows)…	Zapisz pełny log (wierszy: {})…
+Mark   F6	Znacznik   F6
+Mark {} set.	Ustawiono znacznik {}.
+Log automatically above	Loguj automatycznie powyżej

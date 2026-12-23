@@ -1,0 +1,25 @@
+[package]
+name = "tunebench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.38.1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = "0.18"
+roxmltree = "0.21"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serialport = { version = "4.10", default-features = false }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = { version = "0.30.13", default-features = false }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

@@ -1,0 +1,1984 @@
+# Polish names for the texts of rusEFI definition files: English<TAB>Polish.
+Fan 1 Speed Demand vs Temperature	Zapotrzebowanie wentylatora 1 wg temperatury
+Fan 2 Speed Demand vs Temperature	Zapotrzebowanie wentylatora 2 wg temperatury
+WOT Enrichment - AFR adder vs time	Wzbogacenie WOT - dodatek AFR w czasie
+Engine Knock Threshold RPM Based	Próg spalania stukowego wg obrotów
+Script Curve #1	Krzywa skryptowa #1
+Script Curve #2	Krzywa skryptowa #2
+Script Curve #3	Krzywa skryptowa #3
+Script Curve #4	Krzywa skryptowa #4
+Script Curve #5	Krzywa skryptowa #5
+Script Curve #6	Krzywa skryptowa #6
+Dwell time base	Bazowy czas ładowania cewki
+Dwell voltage correction	Korekcja ładowania cewki od napięcia
+TPS AE RPM multiplier	Mnożnik AE od TPS wg obrotów
+Transition duration to measured MAP (s)	Czas przejścia na zmierzony MAP (s)
+Priming pulse fuel mass	Masa paliwa impulsu zalewowego
+MAP Sampling Start Angle	Kąt rozpoczęcia próbkowania MAP
+MAP Sampling Duration	Czas próbkowania MAP
+VR 1 Threshold	Próg VR 1
+VR 2 Threshold	Próg VR 2
+MAF sensor	Czujnik MAF
+Intake air temperature fuel Multiplier	Mnożnik paliwa od temperatury dolotu
+Warmup fuel manual Multiplier	Ręczny mnożnik paliwa rozgrzewania
+Coolant Temperature Boost Duty Multiplier	Mnożnik wypełnienia doładowania od temp. cieczy
+Intake Air Temperature Boost Duty Multiplier	Mnożnik wypełnienia doładowania od temp. dolotu
+Coolant Temperature Boost Target Adder	Dodatek celu doładowania od temp. cieczy
+Intake Air Temperature Boost Target Adder	Dodatek celu doładowania od temp. dolotu
+Cranking Coolant Temperature Multiplier	Mnożnik rozruchowy od temp. cieczy
+Electronic Throttle Body Bias Curve	Krzywa bias elektronicznej przepustnicy
+Electronic Wastegate Actuator Bias Curve	Krzywa bias elektronicznego wastegate
+Cranking TPS Multiplier	Mnożnik rozruchowy od TPS
+Coasting IAC Position	Pozycja zaworu IAC przy wybiegu
+Cranking Idle Valve Curve	Krzywa zaworu biegu jałowego przy rozruchu
+Idle valve Crank-to-Run Taper	Przejście zaworu z rozruchu na pracę
+Idle Target RPM	Docelowe obroty biegu jałowego
+Idle Advance Angle	Wyprzedzenie zapłonu na biegu jałowym
+Cranking Advance Angle	Wyprzedzenie zapłonu przy rozruchu
+Fuel Level	Poziom paliwa
+AFR Target Temperature Adjustment	Korekta celu AFR od temperatury
+Warmup Enrichment	Wzbogacenie przy rozgrzewaniu
+HPFP Lobe Profile	Profil krzywki HPFP
+HPFP Valve Deadtime	Czas martwy zaworu HPFP
+Evap time vs. CLT	Czas odparowania wg CLT
+Evap time vs. MAP	Czas odparowania wg MAP
+Impact fraction vs. CLT	Frakcja osadzania wg CLT
+Impact fraction vs. MAP	Frakcja osadzania wg MAP
+Charge temperature estimation coefficient	Współczynnik estymacji temperatury ładunku
+TCC Lock Curve	Krzywa blokady TCC
+Automatic Shift Points	Punkty automatycznej zmiany biegów
+Transmission Line Pressure Control	Sterowanie ciśnieniem liniowym skrzyni
+Transmission Line Pressure Control - Shift	Ciśnienie liniowe skrzyni - zmiana biegu
+3-2 Shift Solenoid Percent by Speed	Wysterowanie elektrozaworu 3-2 wg prędkości
+Range Switch Input Matrix	Macierz wejść czujnika zakresu
+Ignition Blend 1 Weight	Waga mieszania zapłonu 1
+Ignition Blend 2 Weight	Waga mieszania zapłonu 2
+Ignition Blend 3 Weight	Waga mieszania zapłonu 3
+Ignition Blend 4 Weight	Waga mieszania zapłonu 4
+VE Blend 1 Weight	Waga mieszania VE 1
+VE Blend 2 Weight	Waga mieszania VE 2
+VE Blend 3 Weight	Waga mieszania VE 3
+VE Blend 4 Weight	Waga mieszania VE 4
+Second VE blend bias	Bias mieszania drugiej tablicy VE
+Second Ignition blend bias	Bias mieszania drugiej tablicy zapłonu
+Boost Open Loop Blend 1 Weight	Waga mieszania doładowania w pętli otwartej 1
+Boost Open Loop Blend 2 Weight	Waga mieszania doładowania w pętli otwartej 2
+Boost Closed Loop Blend 1 Weight	Waga mieszania doładowania w pętli zamkniętej 1
+Boost Closed Loop Blend 2 Weight	Waga mieszania doładowania w pętli zamkniętej 2
+Throttle effective area	Efektywna powierzchnia przepustnicy
+Boost Open Loop gear-based modifier	Modyfikator doładowania (pętla otwarta) wg biegu
+Minimum oil pressure	Minimalne ciśnienie oleju
+Maximum oil pressure	Maksymalne ciśnienie oleju
+Target Adjustment 1 Weight	Waga korekty celu 1
+Target Adjustment 2 Weight	Waga korekty celu 2
+Idle flow estimate	Szacowany przepływ na biegu jałowym
+Idle airmass/timing equivalence	Równoważność masa powietrza/zapłon na jałowym
+VVT Advanced Mode - intake P factor vs. distance from target	VVT zaawansowany - człon P dolotu wg odchyłki od celu
+VVT Advanced Mode - exhaust P factor vs. distance from target	VVT zaawansowany - człon P wydechu wg odchyłki od celu
+VVT Advanced Mode - intake duty vs. oil pressure	VVT zaawansowany - wypełnienie dolotu wg ciśnienia oleju
+VVT Advanced Mode - exhaust duty vs. oil pressure	VVT zaawansowany - wypełnienie wydechu wg ciśnienia oleju
+Fuel pressure target (kPa)	Docelowe ciśnienie paliwa (kPa)
+Fuel pump base duty (%)	Bazowe wypełnienie pompy paliwa (%)
+TPS transition enrichment (ms or fraction)	Wzbogacenie przejściowe TPS (ms lub ułamek)
+Additive TPS AE flex multiplier	Dodatkowy mnożnik flex dla AE od TPS
+Fuel-film evaporation flex multiplier	Mnożnik flex odparowania filmu paliwa
+Fuel-film deposition flex multiplier	Mnożnik flex osadzania filmu paliwa
+Traction Control ETB drop	Kontrola trakcji: ograniczenie przepustnicy
+Traction Control Timing drop	Kontrola trakcji: cofnięcie zapłonu
+Traction Control Skip Ignition	Kontrola trakcji: wypadanie zapłonu
+Boost control duty cycle (open loop)	Wypełnienie sterowania doładowaniem (pętla otwarta)
+Boost control target / Closed Loop (kPa)	Cel doładowania / pętla zamknięta (kPa)
+Intake VVT closed loop Target	Cel VVT dolotu (pętla zamknięta)
+Exhaust VVT closed loop Target	Cel VVT wydechu (pętla zamknięta)
+Script Table #1	Tablica skryptowa #1
+Script Table #2	Tablica skryptowa #2
+Script Table #3	Tablica skryptowa #3
+Script Table #4	Tablica skryptowa #4
+Ignition adjustment	Korekta zapłonu
+Fuel adjustment	Korekta paliwa
+Ignition Skip	Wypadanie zapłonu
+Baro Correction	Korekcja barometryczna
+Ignition Table	Tablica zapłonu
+Second Ignition Table	Druga tablica zapłonu
+Ignition Blend 1 Correction (deg)	Korekcja mieszania zapłonu 1 (deg)
+Ignition Blend 2 Correction (deg)	Korekcja mieszania zapłonu 2 (deg)
+Ignition Blend 3 Correction (deg)	Korekcja mieszania zapłonu 3 (deg)
+Ignition Blend 4 Correction (deg)	Korekcja mieszania zapłonu 4 (deg)
+VE blend 1	Mieszanie VE 1
+VE blend 2	Mieszanie VE 2
+VE blend 3	Mieszanie VE 3
+VE blend 4	Mieszanie VE 4
+Boost Open Loop Blend 1 Output Correction (percentage points)	Korekcja wyjścia mieszania doładowania (otwarta) 1 (pkt proc.)
+Boost Open Loop Blend 2 Output Correction (percentage points)	Korekcja wyjścia mieszania doładowania (otwarta) 2 (pkt proc.)
+Boost Closed Loop Blend 1 Target Correction (kPa)	Korekcja celu mieszania doładowania (zamknięta) 1 (kPa)
+Boost Closed Loop Blend 2 Target Correction (kPa)	Korekcja celu mieszania doładowania (zamknięta) 2 (kPa)
+Target Mixture Adder 1	Dodatek do docelowej mieszanki 1
+Target Mixture Adder 2	Dodatek do docelowej mieszanki 2
+Ignition Intake Air Temp correction	Korekcja zapłonu od temperatury dolotu
+Warmup timing correction	Korekcja zapłonu przy rozgrzewaniu
+Trailing spark	Zapłon opóźniony (trailing)
+Engine Torque	Moment obrotowy silnika
+VE Table	Tablica VE
+Idle VE	VE biegu jałowego
+Second VE Table	Druga tablica VE
+Fuel trim cyl 1	Korekta paliwa cyl. 1
+Fuel trim cyl 2	Korekta paliwa cyl. 2
+Fuel trim cyl 3	Korekta paliwa cyl. 3
+Fuel trim cyl 4	Korekta paliwa cyl. 4
+Fuel trim cyl 5	Korekta paliwa cyl. 5
+Fuel trim cyl 6	Korekta paliwa cyl. 6
+Fuel trim cyl 7	Korekta paliwa cyl. 7
+Fuel trim cyl 8	Korekta paliwa cyl. 8
+Fuel trim cyl 9	Korekta paliwa cyl. 9
+Fuel trim cyl 10	Korekta paliwa cyl. 10
+Fuel trim cyl 11	Korekta paliwa cyl. 11
+Fuel trim cyl 12	Korekta paliwa cyl. 12
+Ignition trim cyl 1	Korekta zapłonu cyl. 1
+Ignition trim cyl 2	Korekta zapłonu cyl. 2
+Ign trim cyl 3	Korekta zapłonu cyl. 3
+Ign trim cyl 4	Korekta zapłonu cyl. 4
+Ign trim cyl 5	Korekta zapłonu cyl. 5
+Ign trim cyl 6	Korekta zapłonu cyl. 6
+Ign trim cyl 7	Korekta zapłonu cyl. 7
+Ign trim cyl 8	Korekta zapłonu cyl. 8
+Ign trim cyl 9	Korekta zapłonu cyl. 9
+Ign trim cyl 10	Korekta zapłonu cyl. 10
+Ign trim cyl 11	Korekta zapłonu cyl. 11
+Ign trim cyl 12	Korekta zapłonu cyl. 12
+Estimated MAP - RPM x TPS (kPa)	Szacowany MAP - obroty x TPS (kPa)
+Injection Timing (deg after compression TDC)	Kąt wtrysku (deg po GMP sprężania)
+ETB pedal target	Cel przepustnicy ETB z pedału
+ETB #2 Trim	Korekta ETB #2
+Max knock retard	Maksymalne cofnięcie przy stukaniu
+Burst Knock - timing pull	Spalanie stukowe seryjne - cofnięcie zapłonu
+Knock gain cyl 1	Wzmocnienie czujnika stuku cyl. 1
+Knock gain cyl 2	Wzmocnienie czujnika stuku cyl. 2
+Knock gain cyl 3	Wzmocnienie czujnika stuku cyl. 3
+Knock gain cyl 4	Wzmocnienie czujnika stuku cyl. 4
+Knock gain cyl 5	Wzmocnienie czujnika stuku cyl. 5
+Knock gain cyl 6	Wzmocnienie czujnika stuku cyl. 6
+Knock gain cyl 7	Wzmocnienie czujnika stuku cyl. 7
+Knock gain cyl 8	Wzmocnienie czujnika stuku cyl. 8
+Target AFR Table	Tablica docelowego AFR
+Target Lambda Table	Tablica docelowej lambdy
+WUE Analyze Target	Cel analizy rozgrzewania (WUE)
+VE Analyze Target	Cel analizy VE
+Maximum Lambda Deviation	Maksymalne odchylenie lambdy
+IAC PID Multiplier Table	Tablica mnożnika PID IAC
+Staged Injection %	Wtrysk stopniowany %
+Solenoids Active By Gear	Aktywne elektrozawory wg biegu
+HPFP Target Fuel Pressure	Docelowe ciśnienie paliwa HPFP
+HPFP Pump Feed Forward	Sprzężenie w przód pompy HPFP
+HPFP Fuel mass compensation Factor	Współczynnik kompensacji masy paliwa HPFP
+Plain Injector Model	Prosty model wtryskiwacza
+After start enrichment	Wzbogacenie po rozruchu
+Cranking Cycle Base Fuel	Bazowe paliwo na cykl rozruchu
+Cranking Fuel Multiplier (Coolant vs Ethanol)	Mnożnik paliwa rozruchu (ciecz wg etanolu)
+Priming Pulse Mass (Coolant vs Ethanol)	Masa impulsu zalewowego (ciecz wg etanolu)
+Alternator Voltage Target Table	Tablica docelowego napięcia alternatora
+Injector dead time Battery(x) vs Fuel Pressure(y)	Czas martwy wtryskiwacza: napięcie(x) wg ciśnienia paliwa(y)
+Secondary injector dead time	Czas martwy wtryskiwacza dodatkowego
+Open Loop Idle position CLT vs Target Rpm	Pozycja jałowa w pętli otwartej: CLT wg obrotów docelowych
+Torque reduction cut table	Tablica odcięć redukcji momentu
+Torque reduction ignition retard table	Tablica cofnięcia zapłonu redukcji momentu
+Torque reduction time table	Tablica czasu redukcji momentu
+Long Term Fuel Trim Bank 1	Długoterminowa korekta paliwa bank 1
+Long Term Fuel Trim Bank 2	Długoterminowa korekta paliwa bank 2
+RPM - engine speed	Obroty silnika
+Coolant temp	Temp. cieczy
+Air/Fuel Ratio	Mieszanka (AFR)
+Battery	Akumulator
+Timing: ignition	Zapłon: kąt
+Dwell	Ładowanie cewki
+Throttle position	Położenie przepustnicy
+Config Error	Błąd konfiguracji
+Settings saved	Ustawienia zapisane
+Unsaved changes	Niezapisane zmiany
+No warnings	Brak ostrzeżeń
+Warning	Ostrzeżenie
+No Check Engine	Brak Check Engine
+Trigger ERR	Błąd trigger
+Fan off	Went. wył.
+Fan on	Went. wł.
+Fan 2 off	Went. 2 wył.
+Fan 2 on	Went. 2 wł.
+Fuel pump off	Pompa wył.
+Fuel pump on	Pompa wł.
+No clutch Up	Sprzęgło góra: nie
+Clutch Up	Sprzęgło góra
+No clutch down	Sprzęgło dół: nie
+Clutch down	Sprzęgło dół
+No braking	Bez hamowania
+Brake down	Hamulec wciśnięty
+AC Switch off	Przycisk AC wył.
+AC Switch on	Przycisk AC wł.
+AC Relay off	Przekaźnik AC wył.
+AC Relay on	Przekaźnik AC wł.
+Not idling	Nie na jałowym
+Idling	Bieg jałowy
+Not coasting	Bez wybiegu
+Coasting	Wybieg
+Not decel fuel cut	Bez odcięcia DFCO
+Decel fuel cut	Odcięcie DFCO
+No TPS accel	Bez AE od TPS
+TPS accel active	AE od TPS aktywne
+TPS error	Błąd TPS
+TPS 2 error	Błąd TPS 2
+Pedal OK	Pedał OK
+Pedal error	Błąd pedału
+CLT error	Błąd CLT
+IAT error	Błąd IAT
+Flex error	Błąd flex
+No SD card	Brak karty SD
+SD card present	Karta SD obecna
+ECU Mode	Tryb ECU
+PC Mode	Tryb PC
+Tuning Detected	Wykryto strojenie
+No ETB RPM Limit	Bez limitu obr. ETB
+ETB RPM Limit	Limit obr. ETB
+Setup	Konfiguracja
+Vehicle Information	Dane pojazdu
+Basic Configurations	Konfiguracja podstawowa
+Limits and protection	Limity i zabezpieczenia
+Limits and fallbacks	Limity i tryby awaryjne
+Low oil pressure protection	Zabezpieczenie niskiego ciśnienia oleju
+High oil pressure protection	Zabezpieczenie wysokiego ciśnienia oleju
+Lambda protection	Zabezpieczenie lambda
+Misfire Detection	Wykrywanie wypadania zapłonów
+Trigger	Trigger (czujnik położenia)
+Advanced Trigger	Zaawansowany trigger
+Trigger Gap Override	Nadpisanie szczeliny trigger
+Check Engine Settings	Ustawienia Check Engine
+Battery and alternator	Akumulator i alternator
+Ignition key input Settings	Wejście zapłonu (kluczyk)
+Outputs	Wyjścia
+Fuel Pump Control	Sterowanie pompą paliwa
+Fuel Pressure Target	Docelowe ciśnienie paliwa
+Fuel Pump Base Duty	Bazowe wypełnienie pompy
+Cooling Fans	Wentylatory chłodnicy
+Fan 1 Speed Demand Curve	Krzywa wentylatora 1
+Fan 2 Speed Demand Curve	Krzywa wentylatora 2
+Air Conditioning	Klimatyzacja
+Status LEDs	Diody statusu
+Fuel	Paliwo
+VE 3D view	VE widok 3D
+Injector Setup	Ustawienia wtryskiwaczy
+Injection configuration	Konfiguracja wtrysku
+Injection hardware	Sprzęt wtryskowy
+Injector deadtime (BatV vs fuel pressure)	Czas martwy wtryskiwaczy (napięcie wg ciśnienia)
+Injection Timing	Kąt wtrysku
+Cylinder bank selection	Wybór banku cylindrów
+Injector small-pulse correction	Korekcja krótkich impulsów wtrysku
+Cylinder fuel trims	Korekty paliwa na cylinder
+Staged injection	Wtrysk stopniowany
+Staged injection outputs	Wyjścia wtrysku stopniowanego
+Staged injection % table	Tablica % wtrysku stopniowanego
+VE Blends	Mieszania VE
+VE Blend 1	Mieszanie VE 1
+VE Blend 2	Mieszanie VE 2
+VE Blend 3	Mieszanie VE 3
+VE Blend 4	Mieszanie VE 4
+Target lambda	Docelowa lambda
+Target AFR	Docelowe AFR
+Warmup enrichment	Wzbogacenie przy rozgrzewaniu
+IAT multiplier	Mnożnik od IAT
+Deceleration fuel cutoff (DFCO)	Odcięcie paliwa przy hamowaniu (DFCO)
+Short term fuel trim/Closed loop	Krótkoterminowa korekta / pętla zamknięta
+Long term fuel trims	Długoterminowe korekty paliwa
+Target Lambda Adders	Dodatki do docelowej lambdy
+Target Lambda Adder 1	Dodatek lambdy 1
+Target Lambda Adder 2	Dodatek lambdy 2
+Target AFR Adders	Dodatki do docelowego AFR
+Target AFR Adder 1	Dodatek AFR 1
+Target AFR Adder 2	Dodatek AFR 2
+Fuel Corrections	Korekcje paliwa
+WOT Enrichment	Wzbogacenie WOT
+Charge temperature estimation	Estymacja temperatury ładunku
+Barometric pressure correction	Korekcja ciśnienia barometrycznego
+AE / Transient fueling	AE / paliwo przejściowe
+Acceleration enrichment settings	Ustawienia wzbogacenia przy przyspieszaniu
+TPS / Lua AE calibration	Kalibracja AE (TPS / Lua)
+MAP prediction and sensor fallback	Predykcja MAP i tryb zastępczy
+Wall wetting compensation	Kompensacja filmu paliwa
+Flex fuel transient compensation	Kompensacja przejściowa flex fuel
+Ignition	Zapłon
+Ignition advance	Wyprzedzenie zapłonu
+CLT timing correction	Korekcja zapłonu od CLT
+IAT timing correction	Korekcja zapłonu od IAT
+Ignition hardware	Sprzęt zapłonowy
+Ignition Blends	Mieszania zapłonu
+Ignition Blend 1	Mieszanie zapłonu 1
+Ignition Blend 2	Mieszanie zapłonu 2
+Ignition Blend 3	Mieszanie zapłonu 3
+Ignition Blend 4	Mieszanie zapłonu 4
+Cylinder ign trims	Korekty zapłonu na cylinder
+Ignition trim cyl 3	Korekta zapłonu cyl. 3
+Ignition trim cyl 4	Korekta zapłonu cyl. 4
+Ignition trim cyl 5	Korekta zapłonu cyl. 5
+Ignition trim cyl 6	Korekta zapłonu cyl. 6
+Ignition trim cyl 7	Korekta zapłonu cyl. 7
+Ignition trim cyl 8	Korekta zapłonu cyl. 8
+Multispark	Wielokrotna iskra
+Knock Control	Kontrola spalania stukowego
+Burst Knock	Stukanie seryjne
+Knock sensor gain	Wzmocnienie czujnika stuku
+Cranking	Rozruch
+Cranking settings	Ustawienia rozruchu
+Cranking Air Amount vs CLT	Ilość powietrza przy rozruchu wg CLT
+After-start enrichment	Wzbogacenie po rozruchu
+Priming pulse	Impuls zalewowy
+Cranking Base Fuel  (Engine Cycle vs CLT)	Bazowe paliwo rozruchu (cykl wg CLT)
+Cranking Fuel multiplier	Mnożnik paliwa rozruchu
+Cranking Fuel multiplier (Coolant vs Ethanol)	Mnożnik paliwa rozruchu (ciecz wg etanolu)
+Cranking Fuel TPS multiplier	Mnożnik paliwa rozruchu od TPS
+Cranking ignition advance	Wyprzedzenie zapłonu przy rozruchu
+Idle	Bieg jałowy
+Idle settings	Ustawienia biegu jałowego
+Idle hardware	Sprzęt biegu jałowego
+Idle Target RPM from CLT	Docelowe obroty jałowe wg CLT
+Idle Position from CLT vs Idle Target RPM	Pozycja jałowa wg CLT i obrotów docelowych
+Idle After Start (Crank-to-Run) Taper vs CLT	Przejście po rozruchu na jałowy wg CLT
+Closed-loop Ignition idle timing	Regulacja zapłonem na jałowym (pętla zamknięta)
+IAC PID multiplier	Mnożnik PID IAC
+Coasting Idle position	Pozycja jałowa przy wybiegu
+Idle Ignition advance	Wyprzedzenie zapłonu na jałowym
+Advanced	Zaawansowane
+Engine State Machine	Maszyna stanów silnika
+Launch Control	Launch Control (start)
+Rolling Launch Control	Launch Control w ruchu
+Anti-Lag ALS	Anti-Lag (ALS)
+Torque Control	Sterowanie momentem
+Shift Torque Reduction (Flat Shift)	Redukcja momentu przy zmianie biegu (flat shift)
+Shift Torque Reduction Time table	Tablica czasu redukcji momentu
+Torque Reduction Ignition Retard Table	Tablica cofnięcia zapłonu przy redukcji momentu
+Torque Reduction Ignition Cut Table	Tablica odcięcia zapłonu przy redukcji momentu
+Nitrous Control	Sterowanie podtlenkiem azotu
+VVL Control	Sterowanie VVL
+Cylinder offsets	Przesunięcia cylindrów
+Rotational Idle	Rotacyjny bieg jałowy
+Boost Control	Sterowanie doładowaniem
+Boost control options	Opcje sterowania doładowaniem
+Boost control Open loop base duty cycle	Bazowe wypełnienie doładowania (pętla otwarta)
+Boost control open loop gear adder	Dodatek doładowania wg biegu
+Boost control target	Cel doładowania
+Boost control PID	PID doładowania
+CLT boost duty multiplier	Mnożnik doładowania od CLT
+IAT boost duty multiplier	Mnożnik doładowania od IAT
+CLT boost target adder	Dodatek celu doładowania od CLT
+IAT boost target adder	Dodatek celu doładowania od IAT
+Boost Blends	Mieszania doładowania
+Open Loop Blend 1	Mieszanie pętli otwartej 1
+Open Loop Blend 2	Mieszanie pętli otwartej 2
+Closed Loop Blend 1	Mieszanie pętli zamkniętej 1
+Closed Loop Blend 2	Mieszanie pętli zamkniętej 2
+Generic PWM	Ogólne PWM
+General Purpose PWM 1	PWM ogólnego przeznaczenia 1
+General Purpose PWM 2	PWM ogólnego przeznaczenia 2
+General Purpose PWM 3	PWM ogólnego przeznaczenia 3
+General Purpose PWM 4	PWM ogólnego przeznaczenia 4
+DC motor actuator(s) function	Funkcja siłowników DC
+DC motor actuator(s) hardware	Sprzęt siłowników DC
+Electronic Throttle Body actuator	Siłownik elektronicznej przepustnicy
+ETB bias curve (feed forward)	Krzywa bias ETB (sprzężenie w przód)
+Electronic Wastegate actuator	Siłownik elektronicznego wastegate
+EWG bias curve (feed forward)	Krzywa bias EWG (sprzężenie w przód)
+VVT outputs and PID	Wyjścia i PID VVT
+VVT intake target	Cel VVT dolotu
+VVT exhaust target	Cel VVT wydechu
+Lua Analog Inputs	Wejścia analogowe Lua
+Lua Digital Inputs	Wejścia cyfrowe Lua
+Lua Script PWM Outputs	Wyjścia PWM skryptu Lua
+Lua Buttons	Przyciski Lua
+Lua Calibrations	Kalibracje Lua
+Lua Script Settings	Ustawienia skryptu Lua
+Transmission Settings (alpha)	Ustawienia skrzyni (alfa)
+Gear Selection Settings (alpha)	Ustawienia wyboru biegu (alfa)
+Input Speed Sensor (alpha)	Czujnik prędkości wejściowej (alfa)
+Automatic Shift Points (alpha)	Punkty automatycznej zmiany biegów (alfa)
+Shift Solenoids (alpha)	Elektrozawory zmiany biegów (alfa)
+TCC Lock/Unlock Speed (alpha)	Prędkości blokady TCC (alfa)
+Line Pressure Per Gear (alpha)	Ciśnienie liniowe wg biegu (alfa)
+Line Pressure Per Shift (alpha)	Ciśnienie liniowe wg zmiany (alfa)
+3-2 Shift Solenoid Percent by Speed (alpha)	Elektrozawór 3-2 wg prędkości (alfa)
+Range Selector Input Matrix (alpha)	Macierz wejść wybieraka (alfa)
+Sensors	Czujniki
+Chassis sensors	Czujniki podwozia
+Misc sensors	Czujniki różne
+Vehicle speed sensor	Czujnik prędkości pojazdu
+Ambient temp sensor	Czujnik temp. otoczenia
+A/C Pressure	Ciśnienie klimatyzacji
+Analog input settings	Ustawienia wejść analogowych
+CLT sensor	Czujnik CLT
+IAT sensor	Czujnik IAT
+Accelerator pedal	Pedał gazu
+MAP sensor	Czujnik MAP
+MAP sampling	Próbkowanie MAP
+Baro sensor	Czujnik baro
+MAF transfer function	Charakterystyka MAF
+CAN O2 sensors	Sondy O2 na CAN
+Analog O2 sensor	Analogowa sonda O2
+rusEFI Wideband Tools	Narzędzia rusEFI Wideband
+ETB-style Idle valve position sensor	Czujnik pozycji zaworu jałowego (typu ETB)
+SENT inputs	Wejścia SENT
+Oil sensors	Czujniki oleju
+Oil pressure	Ciśnienie oleju
+Oil temp sensor	Czujnik temp. oleju
+Fuel sensors	Czujniki paliwa
+Fuel pressure	Ciśnienie paliwa
+Fuel temp sensor	Czujnik temp. paliwa
+Fuel level sensor	Czujnik poziomu paliwa
+Turbo sensors	Czujniki turbo
+Electronic Wastegate position sensor	Czujnik pozycji elektronicznego wastegate
+Compressor discharge temp	Temp. za sprężarką
+Aux sensors	Czujniki pomocnicze
+AuxTemp1 sensor	Czujnik AuxTemp1
+AuxTemp2 sensor	Czujnik AuxTemp2
+Aux Sensors	Czujniki pomocnicze
+Console UART	UART konsoli
+CAN Bus Settings	Ustawienia magistrali CAN
+CAN Vehicle speed sensor	Prędkość pojazdu po CAN
+CAN EGT sensors	Czujniki EGT na CAN
+CAN MS IO-Box Settings	Ustawienia CAN MS IO-Box
+Controller	Sterownik
+ECU stimulator	Symulator ECU
+Bench test	Test stanowiskowy
+Injector test	Test wtryskiwaczy
+Base Tunes	Mapy bazowe
+SPI Buses	Magistrale SPI
+SPI Devices	Urządzenia SPI
+rusEFI console	Konsola rusEFI
+SD Card Logger	Zapis na kartę SD
+Connection	Połączenie
+Outputs diagnostic	Diagnostyka wyjść
+Full pinout - Output	Pełny rozkład pinów - wyjścia
+Full pinout - Input	Pełny rozkład pinów - wejścia
+Full pinout - Internal	Pełny rozkład pinów - wewnętrzne
+GDI Injector Control	Sterowanie wtryskiwaczami GDI
+HPFP Cam Configuration	Konfiguracja krzywki HPFP
+HPFP Pump Configuration	Konfiguracja pompy HPFP
+HPFP Target Pressure	Docelowe ciśnienie HPFP
+HPFP Fuel mass compensation factor	Współczynnik kompensacji masy paliwa HPFP
+Traction Control ETB Drop	Kontrola trakcji: przepustnica
+Traction Control Timing Adjustment	Kontrola trakcji: korekta zapłonu
+Tune Lock	Blokada mapy
+Experimental 1	Eksperymentalne 1
+Experimental 2	Eksperymentalne 2
+Experimental 3	Eksperymentalne 3
+Rotary	Silnik Wankla
+Torque	Moment obrotowy
+Torque Table Generator	Generator tablicy momentu
+Help	Pomoc
+rusEFI Info	Informacje o rusEFI
+View	Widok
+Reference Torque	Moment odniesienia
+Reference MAP	MAP odniesienia
+Reference VE	VE odniesienia
+this would adjust Torque table	to skoryguje tablicę momentu
+Generate Base Torque Table	Wygeneruj bazową tablicę momentu
+This table is a global multiplier	Ta tablica jest globalnym mnożnikiem
+1.00 means no correction	1.00 oznacza brak korekty
+1.20 means 20% extra fuel	1.20 oznacza 20% więcej paliwa
+0.80% means 20% less fuel	0.80% oznacza 20% mniej paliwa
+Name	Nazwa
+RPM+TPS mode	Tryb obroty+TPS
+We use these coefficients to approximate air/fuel charge	Tych współczynników używamy do przybliżenia temperatury
+temperature based on CLT and IAT, depending on RPM and TPM	ładunku z CLT i IAT, zależnie od obrotów i TPS
+Low RPM/Low TPS	Niskie obroty / niski TPS
+Low RPM/High TPS	Niskie obroty / wysoki TPS
+High RPM/Low TPS	Wysokie obroty / niski TPS
+High RPM/High TPS	Wysokie obroty / wysoki TPS
+Mode	Tryb
+These two parameters limit the estimate's rate of change	Te dwa parametry ograniczają szybkość zmian estymaty
+Increase rate limit	Limit szybkości wzrostu
+Decrease rate limit	Limit szybkości spadku
+Airflow interpolation mode	Tryb interpolacji przepływu powietrza
+Low flow coefficient	Współczynnik przy małym przepływie
+High flow coefficient	Współczynnik przy dużym przepływie
+Max air flow	Maksymalny przepływ powietrza
+ETB idle maximum angle	Maks. kąt ETB na biegu jałowym
+Estimated cylinder air temperature	Szacowana temperatura powietrza w cylindrze
+Injection	Wtrysk
+Batch injection with individual wiring	Wtrysk grupowy z osobnym okablowaniem
+Alpha-N uses IAT density correction	Alpha-N używa korekcji gęstości z IAT
+Override VE table load axis	Nadpisz oś obciążenia tablicy VE
+Override AFR table load axis	Nadpisz oś obciążenia tablicy AFR
+Injection timing control mode	Tryb sterowania kątem wtrysku
+Ignition Outputs	Wyjścia zapłonu
+Firing order	Kolejność zapłonów
+rusEFI handles firing order	rusEFI obsługuje kolejność zapłonów
+Output Mode is dangerous and can burn out your coils, 99% installs is default,  some Hondas are default inverted	Tryb wyjścia jest niebezpieczny i może spalić cewki; w 99% instalacji jest domyślny, w niektórych Hondach domyślnie odwrócony
+Ignition Cylinder 1	Zapłon cylinder 1
+Ignition Cylinder 2	Zapłon cylinder 2
+Ignition Cylinder 3	Zapłon cylinder 3
+Ignition Cylinder 4	Zapłon cylinder 4
+Ignition Cylinder 5	Zapłon cylinder 5
+Ignition Cylinder 6	Zapłon cylinder 6
+Ignition Cylinder 7	Zapłon cylinder 7
+Ignition Cylinder 8	Zapłon cylinder 8
+Ignition Cylinder 9	Zapłon cylinder 9
+Ignition Cylinder 10	Zapłon cylinder 10
+Ignition Cylinder 11	Zapłon cylinder 11
+Ignition Cylinder 12	Zapłon cylinder 12
+Spark	Iskra
+Spark hardware latency correction	Korekcja opóźnienia sprzętowego iskry
+Individually wired Wasted Spark	Wasted Spark z osobnymi przewodami
+Override ignition table load axis	Nadpisz oś obciążenia tablicy zapłonu
+Use fixed timing while validating with a timing gun	Stały zapłon na czas sprawdzania lampą stroboskopową
+Timing Mode	Tryb wyprzedzenia
+Fixed Timing	Stałe wyprzedzenie
+Engine Metadata	Dane o silniku
+These metadata are used by rusEFI Online	Te dane są używane przez rusEFI Online
+Engine Make	Marka silnika
+Manufacturer Engine Code	Kod silnika producenta
+Vehicle Name	Nazwa pojazdu
+Primary Trigger	Trigger główny
+Strokes	Suwy
+Trigger type	Typ triggera
+Total tooth count	Całkowita liczba zębów
+Missing/skipped tooth count	Liczba brakujących zębów
+Skipped wheel location	Położenie luki na kole
+Reminder that 4-stroke cycle is 720 degrees	Pamiętaj: cykl 4-suwowy to 720 stopni
+For well-known trigger types use '0' trigger angle offset	Dla znanych typów triggera ustaw przesunięcie kąta '0'
+Trigger Angle Advance	Przesunięcie kąta triggera
+Cam Sensor (Primary channel)	Czujnik wałka (kanał główny)
+Crank Sensor (Primary channel)	Czujnik wału (kanał główny)
+Primary Edge	Zbocze główne
+Secondary channel	Kanał drugi
+Secondary Edge	Zbocze drugie
+Cam Inputs	Wejścia wałków
+Cam mode (intake)	Tryb wałka (dolot)
+2JZ Tooth Detection Position	Pozycja wykrywania zęba 2JZ
+2JZ Detection Precision	Precyzja wykrywania 2JZ
+Cam mode (exhaust)	Tryb wałka (wydech)
+Cam sensor bank 1 intake	Czujnik wałka bank 1 dolot
+Cam sensor bank 1 exhaust	Czujnik wałka bank 1 wydech
+Cam sensor bank 2 intake	Czujnik wałka bank 2 dolot
+Cam sensor bank 2 exhaust	Czujnik wałka bank 2 wydech
+intake Cam Edge Select	Zbocze wałka dolotu
+exhaust Cam Edge Select	Zbocze wałka wydechu
+Set offset so VVT indicates 0 degrees in default position	Ustaw przesunięcie tak, by VVT pokazywało 0 stopni w pozycji spoczynkowej
+VVT offset bank 1 intake	Przesunięcie VVT bank 1 dolot
+VVT offset bank 1 exhaust	Przesunięcie VVT bank 1 wydech
+VVT offset bank 2 intake	Przesunięcie VVT bank 2 dolot
+VVT offset bank 2 exhaust	Przesunięcie VVT bank 2 wydech
+Cam for engine sync resolution	Wałek do synchronizacji silnika
+This is a pretty advanced feature for when you are debugging trigger synchronization	Dość zaawansowana funkcja do diagnozowania synchronizacji triggera
+Override well known trigger gaps	Nadpisz znane szczeliny triggera
+First gap from	Pierwsza szczelina od
+First gap to	Pierwsza szczelina do
+Second gap from	Druga szczelina od
+Second gap to	Druga szczelina do
+Gap #3 from	Szczelina #3 od
+Gap #3 to	Szczelina #3 do
+Gap #4 from	Szczelina #4 od
+Gap #4 to	Szczelina #4 do
+Gap #5 from	Szczelina #5 od
+Gap #5 to	Szczelina #5 do
+Gap #6 from	Szczelina #6 od
+Gap #6 to	Szczelina #6 do
+Gap #7 from	Szczelina #7 od
+Gap #7 to	Szczelina #7 do
+Gap #8 from	Szczelina #8 od
+Gap #8 to	Szczelina #8 do
+Override well known VVT gaps	Nadpisz znane szczeliny VVT
+First VVT gap from	Pierwsza szczelina VVT od
+First VVT gap to	Pierwsza szczelina VVT do
+Second VVT gap from	Druga szczelina VVT od
+Second VVT gap to	Druga szczelina VVT do
+VVT gap #3 from	Szczelina VVT #3 od
+VVT gap #3 to	Szczelina VVT #3 do
+VVT gap #4 from	Szczelina VVT #4 od
+VVT gap #4 to	Szczelina VVT #4 do
+Console Logging	Logi konsoli
+Print verbose VVT sync details to console	Wypisuj szczegóły synchronizacji VVT w konsoli
+Print verbose trigger sync to console	Wypisuj synchronizację triggera w konsoli
+Display logic signals	Pokazuj sygnały logiczne
+Do not print messages in case of sync error	Nie wypisuj komunikatów przy błędzie synchronizacji
+Focus on inputs in engine sniffer	Skup się na wejściach w podglądzie silnika
+Require cam/VVT sync for ignition	Zapłon wymaga synchronizacji wałka/VVT
+Cam sync crank revolution	Obrót wału dla synchronizacji wałka
+Maximum cam/VVT sync RPM	Maks. obroty synchronizacji wałka/VVT
+MAP readout angle	Kąt odczytu MAP
+MAP delta threshold	Próg różnicy MAP
+Enable noise filtering	Włącz filtrowanie zakłóceń
+Injector Settings	Ustawienia wtryskiwaczy
+Injector flow	Wydatek wtryskiwacza
+Injector flow units	Jednostki wydatku wtryskiwacza
+Fuel rail pressure sensor	Czujnik ciśnienia na listwie
+Injector flow compensation mode	Tryb kompensacji wydatku
+Injector reference pressure	Ciśnienie odniesienia wtryskiwacza
+Fuel characteristics	Właściwości paliwa
+Stoichiometric ratio	Stosunek stechiometryczny
+E100 stoichiometric ratio	Stosunek stechiometryczny E100
+Experimental settings, do not touch	Ustawienia eksperymentalne, nie ruszać
+Experimental, do not enable	Eksperymentalne, nie włączać
+Use absolute fuel pressure for dead time calculation	Użyj bezwzględnego ciśnienia paliwa do czasu martwego
+Injector Outputs	Wyjścia wtrysku
+Use only first half of outputs for batch mode if your board supports two injectors per channel	W trybie grupowym użyj tylko pierwszej połowy wyjść, jeśli płytka obsługuje dwa wtryskiwacze na kanał
+wire each output to the corresponding cylinder number	podłącz każde wyjście do cylindra o tym samym numerze
+Injection Output 1	Wyjście wtrysku 1
+Injection Output 2	Wyjście wtrysku 2
+Injection Output 3	Wyjście wtrysku 3
+Injection Output 4	Wyjście wtrysku 4
+Injection Output 5	Wyjście wtrysku 5
+Injection Output 6	Wyjście wtrysku 6
+Injection Output 7	Wyjście wtrysku 7
+Injection Output 8	Wyjście wtrysku 8
+Cylinder Banks	Banki cylindrów
+Polynomial Adder	Dodatek wielomianowy
+Also known as GM mode	Znany też jako tryb GM
+Add nonlinearity below pulse	Dodaj nieliniowość poniżej impulsu
+constant offset	stałe przesunięcie
+multiplier for pulsewidth	mnożnik szerokości impulsu
+multiplier for pulsewidth^2	mnożnik szerokości impulsu^2
+multiplier for pulsewidth^3	mnożnik szerokości impulsu^3
+multiplier for pulsewidth^4	mnożnik szerokości impulsu^4
+multiplier for pulsewidth^5	mnożnik szerokości impulsu^5
+multiplier for pulsewidth^6	mnożnik szerokości impulsu^6
+multiplier for pulsewidth^7	mnożnik szerokości impulsu^7
+Ford-model Small Pulse Correction	Korekcja małych impulsów (model Forda)
+Small pulse slope (ALOSL)	Nachylenie dla małych impulsów (ALOSL)
+Set this to 'mass flow'	Ustaw na 'mass flow'
+Large pulse slope (AHISL)	Nachylenie dla dużych impulsów (AHISL)
+Small pulse breakpoint (FUEL_BKPT)	Punkt załamania małych impulsów (FUEL_BKPT)
+Small pulse correction mode	Tryb korekcji małych impulsów
+Lua Out Test	Test wyjść Lua
+Lua Out #1	Wyjście Lua #1
+Lua Out #2	Wyjście Lua #2
+Lua Out #3	Wyjście Lua #3
+Lua Out #4	Wyjście Lua #4
+Lua Out #5	Wyjście Lua #5
+Lua Out #6	Wyjście Lua #6
+Lua Out #7	Wyjście Lua #7
+Lua Out #8	Wyjście Lua #8
+Abort test	Przerwij test
+Injector Test	Test wtryskiwaczy
+Injector #1	Wtryskiwacz #1
+Injector #2	Wtryskiwacz #2
+Injector #3	Wtryskiwacz #3
+Injector #4	Wtryskiwacz #4
+Injector #5	Wtryskiwacz #5
+Injector #6	Wtryskiwacz #6
+Injector #7	Wtryskiwacz #7
+Injector #8	Wtryskiwacz #8
+TCU Solenoid Test	Test elektrozaworów TCU
+Solenoid #1	Elektrozawór #1
+Solenoid #2	Elektrozawór #2
+Solenoid #3	Elektrozawór #3
+Solenoid #4	Elektrozawór #4
+Solenoid #5	Elektrozawór #5
+Solenoid #6	Elektrozawór #6
+Count	Liczba
+On Time	Czas włączenia
+Off Time	Czas wyłączenia
+Reset firmware settings	Przywróć ustawienia fabryczne firmware
+Offset angle for each cylinder if you have an odd fire	Kąt przesunięcia każdego cylindra przy nierównych zapłonach
+engine, like a v-twin or some V6/V10 engines	silniki typu V2 lub niektóre V6/V10
+Positive numbers retard, negative numbers advance	Liczby dodatnie opóźniają, ujemne przyspieszają
+Offset cyl 1	Przesunięcie cyl. 1
+Offset cyl 2	Przesunięcie cyl. 2
+Offset cyl 3	Przesunięcie cyl. 3
+Offset cyl 4	Przesunięcie cyl. 4
+Offset cyl 5	Przesunięcie cyl. 5
+Offset cyl 6	Przesunięcie cyl. 6
+Offset cyl 7	Przesunięcie cyl. 7
+Offset cyl 8	Przesunięcie cyl. 8
+Injection Stage 2 Output 1	Wtrysk 2. stopnia, wyjście 1
+Injection Stage 2 Output 2	Wtrysk 2. stopnia, wyjście 2
+Injection Stage 2 Output 3	Wtrysk 2. stopnia, wyjście 3
+Injection Stage 2 Output 4	Wtrysk 2. stopnia, wyjście 4
+Injection Stage 2 Output 5	Wtrysk 2. stopnia, wyjście 5
+Injection Stage 2 Output 6	Wtrysk 2. stopnia, wyjście 6
+Injection Stage 2 Output 7	Wtrysk 2. stopnia, wyjście 7
+Injection Stage 2 Output 8	Wtrysk 2. stopnia, wyjście 8
+Enable	Włącz
+Secondary injector flow	Wydatek wtryskiwacza dodatkowego
+Secondary injector flow compensation mode	Tryb kompensacji wtryskiwacza dodatkowego
+Secondary injector reference pressure	Ciśnienie odniesienia wtryskiwacza dodatkowego
+Delay & Dwell	Opóźnienie i ładowanie
+Spark duration	Czas trwania iskry
+Subsequent spark dwell	Ładowanie dla kolejnych iskier
+Configuration	Konfiguracja
+Maximum engine speed	Maksymalne obroty silnika
+Fire sparks for this angle duration	Iskry przez taki zakres kąta
+Maximum extra spark count	Maks. liczba dodatkowych iskier
+WARNING! These settings have the potential to overheat ignition components	UWAGA! Te ustawienia mogą przegrzać elementy zapłonu
+and cause other nasty misbehavior.  Use with care, at your own risk!	i powodować inne przykre skutki. Używaj ostrożnie, na własne ryzyko!
+Not recommended for use on distributor or wasted spark ignition systems.	Niezalecane dla zapłonu z rozdzielaczem ani wasted spark.
+Enable multiple sparks	Włącz wielokrotną iskrę
+Blend input	Wejście mieszania
+Selects the signal controlling correction weight.	Wybiera sygnał sterujący wagą korekty.
+The weight curve maps it to 0-100%; Zero disables.	Krzywa wagi mapuje go na 0-100%; zero wyłącza.
+Load axis override (Zero = default)	Nadpisanie osi obciążenia (zero = domyślna)
+Selects the correction table's Y-axis signal.	Wybiera sygnał osi Y tablicy korekcji.
+Zero uses main ignition-table load; RPM stays on X.	Zero używa obciążenia głównej tablicy zapłonu; obroty zostają na X.
+Positive corrections advance; negative ones retard.	Korekty dodatnie przyspieszają, ujemne opóźniają.
+Controls how strongly the correction is applied.	Określa, jak mocno stosowana jest korekta.
+The weight curve maps this input to 0-100%.	Krzywa wagi mapuje to wejście na 0-100%.
+Zero keeps normal VE load; RPM stays on X.	Zero zachowuje zwykłe obciążenie VE; obroty zostają na X.
+Zero uses the base open-loop table's load source.	Zero używa źródła obciążenia bazowej tablicy otwartej pętli.
+Values add percentage points to the control output.	Wartości dodają punkty procentowe do wyjścia sterowania.
+Boost Open Loop Blend 1	Mieszanie doładowania (pętla otwarta) 1
+Boost Open Loop Blend 2	Mieszanie doładowania (pętla otwarta) 2
+Zero uses driver demand (configured pedal or TPS).	Zero używa żądania kierowcy (pedał lub TPS).
+Values add kPa to the pressure target.	Wartości dodają kPa do celu ciśnienia.
+Boost Closed Loop Blend 1	Mieszanie doładowania (pętla zamknięta) 1
+Boost Closed Loop Blend 2	Mieszanie doładowania (pętla zamknięta) 2
+AFR display	Wyświetlanie AFR
+Table values use gasoline scale: 14.7 x lambda.	Wartości tablicy w skali benzynowej: 14.7 x lambda.
+Final target AFR follows the actual fuel.	Końcowe docelowe AFR zależy od faktycznego paliwa.
+Selects the signal controlling adjustment weight.	Wybiera sygnał sterujący wagą korekty.
+Selects the adjustment table's Y-axis signal.	Wybiera sygnał osi Y tablicy korekty.
+Zero uses main target-table load; RPM stays on X.	Zero używa obciążenia głównej tablicy celu; obroty zostają na X.
+Negative adjustments richen; positive ones lean.	Korekty ujemne wzbogacają, dodatnie zubażają.
+Dwell Duty Mode	Tryb wypełnienia ładowania
+Duty %	Wypełnienie %
+aux1 Thermistor Settings	Ustawienia termistora aux1
+Input channel	Kanał wejściowy
+Here is three pairs of thermistor temperature and resistance.	Trzy pary temperatura - rezystancja termistora.
+Typical temperatures is -40 deg C, 0 deg C and 100 deg C	Typowe temperatury to -40, 0 i 100 st. C
+Lowest temperature	Najniższa temperatura
+Resistance @ LT	Rezystancja przy najniższej
+Middle temperature	Średnia temperatura
+Resistance @ MT	Rezystancja przy średniej
+Highest temperature	Najwyższa temperatura
+Resistance @ HT	Rezystancja przy najwyższej
+aux2 Thermistor Settings	Ustawienia termistora aux2
+Oil Temp Sensor Settings	Ustawienia czujnika temp. oleju
+Pullup resistor	Rezystor podciągający
+Flex fuel sensor	Czujnik flex fuel
+Flex Signal	Sygnał flex
+Fuel Temp Sensor Settings	Ustawienia czujnika temp. paliwa
+Ambient Temp Sensor Settings	Ustawienia czujnika temp. otoczenia
+Put this sensor before any turbocharger/supercharger	Zamontuj ten czujnik przed turbosprężarką/kompresorem,
+near the air filter.	blisko filtra powietrza.
+Compressor Discharge Temp Settings	Ustawienia temperatury za sprężarką
+Put this sensor after the turbocharger/supercharger	Zamontuj ten czujnik za turbosprężarką/kompresorem,
+but before the intercooler.	ale przed intercoolerem.
+Inputs	Wejścia
+Primary sensor input	Wejście czujnika głównego
+Primary closed	Główny: zamknięte
+Primary open	Główny: otwarte
+Secondary sensor input	Wejście czujnika drugiego
+Secondary closed	Drugi: zamknięte
+Secondary open	Drugi: otwarte
+Calibration	Kalibracja
+Auto Calibrate ETB 1	Autokalibracja ETB 1
+Grab Closed	Zapisz zamknięte
+Grab Fully Open	Zapisz w pełni otwarte
+Throttle Body #1 Sensor(s)	Czujniki przepustnicy #1
+Throttle Body #2 Sensor(s)	Czujniki przepustnicy #2
+Primary sensor	Czujnik główny
+Primary min	Główny min.
+Primary max	Główny maks.
+Secondary sensor	Czujnik drugi
+Secondary min	Drugi min.
+Secondary max	Drugi maks.
+Auto Calibrate ETB 2	Autokalibracja ETB 2
+SENT TPS	TPS SENT
+ETB SENT type	Typ SENT ETB
+ETB SENT input	Wejście SENT ETB
+Closed value	Wartość zamknięta
+Open value	Wartość otwarta
+TPS/PPS Limits	Limity TPS/PPS
+TPS/PPS minimum valid value	Minimalna poprawna wartość TPS/PPS
+TPS/PPS maximum valid value	Maksymalna poprawna wartość TPS/PPS
+TPS/PPS Error Detection Threshold	Próg wykrywania błędu TPS/PPS
+ETB Position Sensors special cases	Przypadki szczególne czujników ETB
+Ford/Toyota redundant TPS mode	Redundantny TPS w stylu Ford/Toyota
+Secondary TPS maximum	Maksimum drugiego TPS
+TPS Smoothing (TPS1 & TPS2)	Wygładzanie TPS (TPS1 i TPS2)
+Smoothing alpha (1 = off)	Współczynnik wygładzania (1 = wył.)
+Fast-change reset threshold	Próg resetu przy szybkiej zmianie
+Fast-change reset time window	Okno czasowe resetu przy szybkiej zmianie
+Pedal Position Sensors special cases	Przypadki szczególne czujników pedału
+Ford/Toyota redundant PPS mode	Redundantny PPS w stylu Ford/Toyota
+Secondary PPS maximum	Maksimum drugiego PPS
+Accelerator position primary sensor	Czujnik główny pedału gazu
+Up (idle) voltage	Napięcie puszczonego (jałowy)
+Down (WOT) voltage	Napięcie wciśniętego (WOT)
+Accelerator position secondary sensor	Czujnik drugi pedału gazu
+Grab Idle/Up	Zapisz puszczony
+Grab WOT/Down	Zapisz wciśnięty
+Accelerator Exp Average	Średnia wykładnicza pedału
+Input	Wejście
+Min (fully closed, most boost)	Min (zamknięty, najwięcej doładowania)
+Max (fully open, least boost)	Maks (otwarty, najmniej doładowania)
+Min (valve closed, low idle)	Min (zawór zamknięty, niskie obroty)
+Max (valve open, high idle)	Maks (zawór otwarty, wysokie obroty)
+Traction Ignition Skip	Kontrola trakcji: wypadanie zapłonu
+Low-Z smart injector control	Sterowanie inteligentnymi wtryskiwaczami Low-Z
+SPI Chip Select	Chip Select SPI
+SPI Device	Urządzenie SPI
+Boost voltage	Napięcie podbicia
+Boost current target	Docelowy prąd podbicia
+Min boost time	Minimalny czas podbicia
+Max boost time (timeout)	Maksymalny czas podbicia (limit)
+Peak phase current target	Docelowy szczytowy prąd fazy
+Peak phase duration	Czas trwania szczytu
+Peak phase loop off time	Czas wyłączenia pętli szczytowej
+Peak -> Hold Bypass Time	Czas przejścia szczyt -> podtrzymanie
+Hold current target	Docelowy prąd podtrzymania
+Hold phase loop off time	Czas wyłączenia pętli podtrzymania
+Maximum injection duration	Maksymalny czas wtrysku
+Other Sensor Inputs	Inne wejścia czujników
+Clutch Down	Sprzęgło dół
+Clutch Down mode	Tryb sprzęgła dół
+Clutch Up mode	Tryb sprzęgła góra
+Brake Pedal	Pedał hamulca
+Brake Pedal Mode	Tryb pedału hamulca
+Turbo Speed Sensor	Czujnik prędkości turbo
+Turbo Speed Multiplier	Mnożnik prędkości turbo
+Throttle inlet pressure sensor	Czujnik ciśnienia przed przepustnicą
+Compressor discharge pressure sensor	Czujnik ciśnienia za sprężarką
+Tachometer output	Wyjście obrotomierza
+Narrowband O2 heater output	Wyjście grzałki sondy wąskopasmowej
+Idle Solenoid Primary output	Elektrozawór jałowy - wyjście główne
+Idle Solenoid Secondary output	Elektrozawór jałowy - wyjście drugie
+Idle Stepper Dir	Silnik krokowy jałowy - kierunek
+Idle Stepper Step	Silnik krokowy jałowy - krok
+Idle Stepper Enable	Silnik krokowy jałowy - włączenie
+Fuel Pump output	Wyjście pompy paliwa
+Fan Pin	Pin wentylatora
+A/C Relay	Przekaźnik AC
+Main Relay Pin	Pin przekaźnika głównego
+Starter Control Pin	Pin sterowania rozrusznikiem
+Starter Relay Disable Pin	Pin blokady przekaźnika rozrusznika
+VVT solenoid bank 1 intake	Elektrozawór VVT bank 1 dolot
+VVT solenoid bank 1 exhaust	Elektrozawór VVT bank 1 wydech
+VVT solenoid bank 2 intake	Elektrozawór VVT bank 2 dolot
+VVT solenoid bank 2 exhaust	Elektrozawór VVT bank 2 wydech
+Boost Solenoid	Elektrozawór doładowania
+Nitrous Relay	Przekaźnik nitro
+VVL Relay	Przekaźnik VVL
+GP PWM 1 Output	Wyjście GP PWM 1
+GP PWM 2 Output	Wyjście GP PWM 2
+GP PWM 3 Output	Wyjście GP PWM 3
+GP PWM 4 Output	Wyjście GP PWM 4
+Ignition Output 1	Wyjście zapłonu 1
+Ignition Output 2	Wyjście zapłonu 2
+Ignition Output 3	Wyjście zapłonu 3
+Ignition Output 4	Wyjście zapłonu 4
+Ignition Output 5	Wyjście zapłonu 5
+Ignition Output 6	Wyjście zapłonu 6
+Ignition Output 7	Wyjście zapłonu 7
+Ignition Output 8	Wyjście zapłonu 8
+Analog	Analogowe
+Throttle pedal Position Channel	Kanał położenia pedału gazu
+Throttle pedal Position #2	Pedał gazu #2
+TPS1 ADC input	Wejście ADC TPS1
+TPS2 ADC input	Wejście ADC TPS2
+CLT ADC input	Wejście ADC CLT
+IAT ADC input	Wejście ADC IAT
+vBatt ADC input	Wejście ADC napięcia akumulatora
+MAF ADC input	Wejście ADC MAF
+MAF 2 ADC input	Wejście ADC MAF 2
+AFR ADC input	Wejście ADC AFR
+AFR 2 ADC input	Wejście ADC AFR 2
+Baro ADC input	Wejście ADC baro
+MAP ADC input	Wejście ADC MAP
+Fuel Level input	Wejście poziomu paliwa
+Aux Analog	Pomocnicze analogowe
+Aux Temperature #1	Temperatura pomocnicza #1
+Aux Temperature #2	Temperatura pomocnicza #2
+Aux Fast Analog	Pomocnicze szybkie analogowe
+Aux ADC #1	Pomocniczy ADC #1
+Aux ADC #2	Pomocniczy ADC #2
+Aux ADC #3	Pomocniczy ADC #3
+Aux ADC #4	Pomocniczy ADC #4
+Aux ADC #5	Pomocniczy ADC #5
+Aux ADC #6	Pomocniczy ADC #6
+Aux ADC #7	Pomocniczy ADC #7
+Aux ADC #8	Pomocniczy ADC #8
+Digital	Cyfrowe
+Vehicle Speed input	Wejście prędkości pojazdu
+Clutch Down input	Wejście sprzęgła dół
+Clutch Up input	Wejście sprzęgła góra
+Brake pedal input	Wejście pedału hamulca
+A/C Switch	Przycisk AC
+Primary input channel	Główny kanał wejściowy
+Cam Sync/VVT input	Wejście wałka/VVT
+Start/Stop Button	Przycisk Start/Stop
+Upshift Pin	Pin zmiany w górę
+Downshift Pin	Pin zmiany w dół
+Misc.	Różne
+SD CS Pin	Pin CS karty SD
+Debug Trigger Sync	Synchronizacja triggera (debug)
+Debug Trigger State	Stan triggera (debug)
+trigger stimulator output #1	Wyjście symulatora triggera #1
+trigger stimulator output #2	Wyjście symulatora triggera #2
+All IO - Outputs	Wszystkie wyjścia
+All IO - Inputs	Wszystkie wejścia
+Input three pairs of thermistor temperature and resistance.	Podaj trzy pary temperatura - rezystancja termistora.
+Typical temperatures are -40 deg C, 0 deg C and 100 deg C	Typowe temperatury to -40, 0 i 100 st. C
+Linear characteristic	Charakterystyka liniowa
+CLT Sensor	Czujnik CLT
+Aux Linear Sensor #1	Pomocniczy czujnik liniowy #1
+Low voltage	Niskie napięcie
+Low value	Niska wartość
+High voltage	Wysokie napięcie
+High value	Wysoka wartość
+Aux Linear Sensor #2	Pomocniczy czujnik liniowy #2
+Aux Linear Sensor #3	Pomocniczy czujnik liniowy #3
+ADC input	Wejście ADC
+Aux Linear Sensor #4	Pomocniczy czujnik liniowy #4
+Aux Speed Input 1	Pomocnicze wejście prędkości 1
+Aux Speed Input 2	Pomocnicze wejście prędkości 2
+Use Aux Speed Sensors for slip ratio	Użyj pomocniczych czujników prędkości do poślizgu
+Use VSS As Second Wheel Speed	Użyj VSS jako prędkości drugiego koła
+SENT protocol inputs	Wejścia protokołu SENT
+Only first ETB supports SENT TPS at this point	Na razie tylko pierwsze ETB obsługuje TPS SENT
+SENT Input #1	Wejście SENT #1
+Custom calibration	Własna kalibracja
+Low point voltage	Napięcie dolnego punktu
+Low point pressure	Ciśnienie dolnego punktu
+High point voltage	Napięcie górnego punktu
+High point pressure	Ciśnienie górnego punktu
+Input pin	Pin wejściowy
+Sensor model	Model czujnika
+Fault detection	Wykrywanie usterki
+Fault if reading below	Usterka, gdy odczyt poniżej
+Fault if reading above	Usterka, gdy odczyt powyżej
+Measure Map Only In One Cylinder	Mierz MAP tylko w jednym cylindrze
+Samples per cycle	Próbek na cykl
+Input smoothing (EMA alpha)	Wygładzanie wejścia (EMA alfa)
+Analog Sensor	Czujnik analogowy
+Baro input	Wejście baro
+Low Value	Niska wartość
+High Value	Wysoka wartość
+Type	Typ
+Digital Sensor	Czujnik cyfrowy
+Window averaging	Uśrednianie okienne
+MAF filter parameter	Parametr filtra MAF
+O2 sensor	Sonda O2
+low voltage	niskie napięcie
+low value	niska wartość
+high voltage	wysokie napięcie
+high value	wysoka wartość
+Correction	Korekta
+O2 Sensor 1 I/O	Wejścia/wyjścia sondy O2 nr 1
+Narrowband Heater output	Wyjście grzałki wąskopasmowej
+O2 Sensor 2 I/O	Wejścia/wyjścia sondy O2 nr 2
+CAN support EGT1 to EGT6 inputs	Obsługa wejść EGT1-EGT6 po CAN
+CAN EGT (AEM X series of RusEFI)	EGT po CAN (seria AEM X lub RusEFI)
+SPI EGT sensors	Czujniki EGT po SPI
+If both CAN and SPI EGT sensors are used, please leave two first for CAN	Przy EGT po CAN i SPI zostaw dwa pierwsze dla CAN
+CS for EGT1	CS dla EGT1
+CS for EGT2	CS dla EGT2
+CS for EGT3	CS dla EGT3
+CS for EGT4	CS dla EGT4
+CS for EGT5	CS dla EGT5
+CS for EGT6	CS dla EGT6
+CS for EGT7	CS dla EGT7
+CS for EGT8	CS dla EGT8
+EGT inputs	Wejścia EGT
+Solenoid	Elektrozawór
+Double Solenoid Mode	Tryb dwóch elektrozaworów
+Idle Solenoid output(s) Mode	Tryb wyjść elektrozaworu jałowego
+Idle Solenoid Frequency	Częstotliwość elektrozaworu jałowego
+Keep powered while engine stopped	Zasilaj przy zgaszonym silniku
+(held at the cranking position for a minute after the engine stops, then off)	(przez minutę po zgaszeniu trzyma pozycję rozruchową, potem wyłącza)
+H-Bridge Hardware No1	Mostek H nr 1
+No1 Direction #1	Nr 1 kierunek #1
+No1 Direction #2	Nr 1 kierunek #2
+No1 Control	Nr 1 sterowanie
+No1 Disable	Nr 1 wyłączenie
+H-Bridge Hardware No2	Mostek H nr 2
+No2 Direction #1	Nr 2 kierunek #1
+No2 Direction #2	Nr 2 kierunek #2
+No2 Control	Nr 2 sterowanie
+No2 Disable	Nr 2 wyłączenie
+H-Bridge Hardware	Sprzęt mostka H
+This is not about ETB pinout	To nie dotyczy pinów ETB
+98.8% of users should not touch this see #9008	98.8% użytkowników nie powinno tego ruszać, patrz #9008
+Two-wire mode	Tryb dwuprzewodowy
+H-Bridge #1 function	Funkcja mostka H #1
+H-Bridge #2 function	Funkcja mostka H #2
+Stepper H-Bridge Hardware	Mostek H silnika krokowego
+Inverted driver pins	Odwrócone piny sterownika
+Stepper Controller Hardware	Sterownik silnika krokowego
+Idle Stepper Step Pin	Pin kroku silnika jałowego
+Idle Stepper Dir Pin	Pin kierunku silnika jałowego
+Idle Stepper Dir Pin Mode	Tryb pinu kierunku
+Idle Stepper Enable Pin	Pin włączenia silnika jałowego
+Idle Stepper Enable Pin Mode	Tryb pinu włączenia
+Stepper Direct-Drive Hardware	Bezpośrednie sterowanie krokowcem
+Drive stepper with dual H bridges	Steruj krokowcem dwoma mostkami H
+Drive stepper with PushPull outputs	Steruj krokowcem wyjściami push-pull
+Stepper reaction time	Czas reakcji krokowca
+Stepper total steps	Całkowita liczba kroków
+Stepper parking extra steps, %	Dodatkowe kroki parkowania, %
+Force parking every restart	Parkuj przy każdym restarcie
+Micro-Stepping	Mikrokroki
+Stepping Mode	Tryb kroków
+Min. Duty Cycle	Min. wypełnienie
+Max. Duty Cycle	Maks. wypełnienie
+Stepper	Silnik krokowy
+Idle Valve Hardware	Sprzęt zaworu jałowego
+ECU reboot needed to apply these settings	Te ustawienia wymagają restartu ECU
+Use Stepper	Użyj silnika krokowego
+Electronic throttle idle range	Zakres biegu jałowego przepustnicy
+Closed Loop Idle	Bieg jałowy w pętli zamkniętej
+P-factor	Człon P
+I-factor	Człon I
+D-factor	Człon D
+Max	Maks
+iTerm Min	Człon I min
+iTerm Max	Człon I maks
+PID Extra for low RPM	Dodatek PID na niskich obrotach
+Use IAC PID Multiplier Table	Użyj tablicy mnożnika PID IAC
+Open Loop Idle	Bieg jałowy w pętli otwartej
+Idle modifier when in P or N	Modyfikator jałowych na P lub N
+A/C adder	Dodatek od klimatyzacji
+A/C RPM target	Docelowe obroty z klimatyzacją
+Fan #1 adder	Dodatek wentylatora #1
+Fan #2 adder	Dodatek wentylatora #2
+Idle Detection Thresholds	Progi wykrywania biegu jałowego
+TPS threshold	Próg TPS
+RPM upper limit	Górny limit obrotów
+RPM deadzone	Strefa nieczułości obrotów
+Max vehicle speed	Maks. prędkość pojazdu
+Extra Idle Features	Dodatkowe funkcje biegu jałowego
+Separate idle ignition table	Osobna tablica zapłonu biegu jałowego
+Use idle ignition table while coasting	Używaj jałowej tablicy zapłonu przy wybiegu
+Separate idle VE table	Osobna tablica VE biegu jałowego
+Override Idle VE table load axis	Nadpisz oś obciążenia jałowej tablicy VE
+Ramp target on return to idle	Rampa celu przy powrocie na jałowy
+Ramp target duration	Czas rampy celu
+Separate idle tables for cranking taper	Osobne tablice jałowe dla przejścia po rozruchu
+Separate coasting idle table	Osobna tablica jałowa dla wybiegu
+Dashpot coasting-to-idle Initial idle Adder	Amortyzator wybieg-jałowy: dodatek początkowy
+Dashpot coasting-to-idle Hold time	Amortyzator wybieg-jałowy: czas trzymania
+Dashpot coasting-to-idle Decay time	Amortyzator wybieg-jałowy: czas zanikania
+Idle control mode	Tryb regulacji biegu jałowego
+Solenoid idle control is disabled at zero RPM	Elektrozawór jałowy jest wyłączony przy zerowych obrotach
+Enable closed loop idle ignition timing	Regulacja jałowych zapłonem (pętla zamknięta)
+Gain is in degrees advance per rpm away from target	Wzmocnienie: stopnie wyprzedzenia na obr/min odchyłki od celu
+A good starting point is 0.1 = 10 deg per 100 rpm	Dobry punkt startowy: 0.1 = 10 st. na 100 obr/min
+Proportional gain	Wzmocnienie proporcjonalne
+Integral gain	Wzmocnienie całkujące
+Derivative gain	Wzmocnienie różniczkujące
+Min adjustment (retard)	Min. korekta (opóźnienie)
+Max adjustment (advance)	Maks. korekta (przyspieszenie)
+Soft entry time	Czas łagodnego wejścia
+Fan 1 PWM status	Stan PWM wentylatora 1
+Fan 2 PWM status	Stan PWM wentylatora 2
+Fan 1 On/Off	Wentylator 1 wł./wył.
+On temperature	Temperatura włączenia
+Off temperature	Temperatura wyłączenia
+Fan 1 PWM	PWM wentylatora 1
+Enable PWM mode	Włącz tryb PWM
+PWM frequency	Częstotliwość PWM
+PWM duty for fan OFF	Wypełnienie PWM przy wyłączonym
+PWM duty for fan FULL speed	Wypełnienie PWM na pełnych obrotach
+Soft-start time	Czas łagodnego startu
+Fan 1	Wentylator 1
+Output	Wyjście
+Output mode	Tryb wyjścia
+A/C control mode	Tryb sterowania klimatyzacją
+A/C pressure on / full speed	Ciśnienie AC: włącz / pełna moc
+A/C pressure off	Ciśnienie AC: wyłącz
+Disable when engine stopped	Wyłącz przy zgaszonym silniku
+Disable above vehicle speed	Wyłącz powyżej prędkości
+Disable speed hysteresis	Histereza prędkości wyłączenia
+Idle adder	Dodatek do biegu jałowego
+Fan 2 On/Off	Wentylator 2 wł./wył.
+Fan 2 PWM	PWM wentylatora 2
+Fan 2	Wentylator 2
+Status	Stan
+Test Fan 1	Test wentylatora 1
+Test Fan 2	Test wentylatora 2
+Region Configuration	Konfiguracja regionów
+Idle region RPM	Obroty regionu jałowego
+Overrun region load	Obciążenie regionu hamowania silnikiem
+Power region load	Obciążenie regionu mocy
+Idle Region	Region jałowy
+Time const	Stała czasowa
+Max add	Maks. dodanie
+Max remove	Maks. odjęcie
+Overrun Region	Region hamowania silnikiem
+Power Region	Region mocy
+Main Region	Region główny
+Flex Sensor	Czujnik flex
+UEGO type	Typ sondy UEGO
+RusEFI WBO ID	ID RusEFI WBO
+AEM ID	ID AEM
+Support for AEM or RusEFI CAN UEGO	Obsługa UEGO AEM lub RusEFI po CAN
+Enable CAN Wideband	Włącz sondę szerokopasmową po CAN
+Wideband CAN bus	Magistrala CAN sondy
+Smoothing Factor	Współczynnik wygładzania
+Please use force heating only for testing.	Wymuszone grzanie tylko do testów.
+Never keep enabled outside workshop.	Nigdy nie zostawiaj włączonego poza warsztatem.
+This can damage your sensor.	Może uszkodzić sondę.
+Force O2 sensor heating	Wymuś grzanie sondy O2
+Restart all WBO	Zrestartuj wszystkie WBO
+Update 2023 Firmware from file	Aktualizuj firmware 2023 z pliku
+Disable CAN O2 sensor(s) to enable this settings	Wyłącz sondy O2 na CAN, aby włączyć te ustawienia
+Low threshold	Próg dolny
+High threshold	Próg górny
+Filter Alpha	Alfa filtra
+Update period	Okres odświeżania
+Fuel Level Sensor	Czujnik poziomu paliwa
+IAT Sensor	Czujnik IAT
+Oil Pressure Sensor	Czujnik ciśnienia oleju
+Oil Pressure input	Wejście ciśnienia oleju
+low pressure	niskie ciśnienie
+high pressure	wysokie ciśnienie
+Sensor scaling	Skalowanie czujnika
+Fuel Low Pressure Sensor	Czujnik niskiego ciśnienia paliwa
+Analog input	Wejście analogowe
+sensor type	typ czujnika
+Fuel High Pressure Sensor	Czujnik wysokiego ciśnienia paliwa
+Sensor SENT type	Typ czujnika SENT
+Sensor SENT input	Wejście czujnika SENT
+Fuel Pressure Sensor	Czujnik ciśnienia paliwa
+A/C Pressure Sensor	Czujnik ciśnienia klimatyzacji
+Input/Learning state	Stan wejścia/uczenia
+Short term fuel trim	Krótkoterminowa korekta paliwa
+Settings used for both correction and learning:	Ustawienia korekcji i uczenia:
+Minimum CLT	Minimalne CLT
+Startup delay	Opóźnienie po starcie
+After DFCO delay	Opóźnienie po DFCO
+Detect Tuning and Suspend	Wykrywaj strojenie i wstrzymaj
+Settings used for learning only:	Ustawienia tylko do uczenia:
+Minimum AFR for learning	Minimalne AFR do uczenia
+Maximum AFR for learning	Maksymalne AFR do uczenia
+Adjustment deadband	Martwa strefa korekty
+Ignore error magnitude	Ignoruj błąd powyżej
+Output correction	Korekta wyjściowa
+Correction state:	Stan korekcji:
+Long term fuel trim	Długoterminowa korekta paliwa
+Requires SD card	Wymaga karty SD
+Gathering Data	Zbieranie danych
+See Short term fuel trim/Closed loop for region definitions	Definicje regionów: patrz korekta krótkoterminowa / pętla zamknięta
+Time const for Idle region	Stała czasowa regionu jałowego
+Time const for Overrun region	Stała czasowa regionu hamowania
+Time const for Power region	Stała czasowa regionu mocy
+Time const for Cruise region	Stała czasowa regionu przelotowego
+Learning deadband	Martwa strefa uczenia
+Apply Correction	Zastosuj korektę
+Commands	Polecenia
+Reset LTFT trims	Wyzeruj korekty LTFT
+Apply LTFT to VE and reset	Wpisz LTFT do VE i wyzeruj
+Short term fuel trims should be enabled and configured	Krótkoterminowe korekty powinny być włączone i skonfigurowane
+Trim bank 1	Korekta bank 1
+Trim bank 2	Korekta bank 2
+Output test modes	Tryby testu wyjść
+Iterations	Iteracje
+Reference gauges	Zegary odniesienia
+--- ON/OFF mode: pin activates full table switch ---	--- Tryb ON/OFF: pin przełącza całą tablicę ---
+Second VE table input pin	Pin wejścia drugiej tablicy VE
+Second VE table input mode	Tryb wejścia drugiej tablicy VE
+--- Blend mode: blend between primary and second VE ---	--- Tryb mieszania: mieszaj pierwszą i drugą VE ---
+(ignored when pin is active; set Zero to disable blend)	(ignorowane, gdy pin aktywny; Zero wyłącza mieszanie)
+Blend parameter	Parametr mieszania
+Second Ignition table input pin	Pin wejścia drugiej tablicy zapłonu
+Second Ignition table input mode	Tryb wejścia drugiej tablicy zapłonu
+--- Blend mode: blend between primary and second Ignition ---	--- Tryb mieszania: mieszaj pierwszy i drugi zapłon ---
+VVT status & offset	Stan i przesunięcie VVT
+Intake VVT Target	Cel VVT dolotu
+A/C Settings	Ustawienia klimatyzacji
+A/C switch	Przełącznik AC
+A/C switch mode	Tryb przełącznika AC
+A/C Relay Mode	Tryb przekaźnika AC
+A/C compressor delay	Opóźnienie sprężarki AC
+Max RPM	Maks. obroty
+Max CLT	Maks. CLT
+Max TPS	Maks. TPS
+A/C Idle adder	Dodatek jałowy od AC
+A/C Idle RPM	Obroty jałowe z AC
+RPM low threshold	Dolny próg obrotów
+Pressure Low disable	Wyłączenie przy niskim ciśnieniu
+Pressure High disable	Wyłączenie przy wysokim ciśnieniu
+A/C Pressure Enable Hysteresis	Histereza włączenia od ciśnienia AC
+Fuel Pump	Pompa paliwa
+Control mode	Tryb sterowania
+Prime duration	Czas zalewania
+Test Fuel Pump	Test pompy paliwa
+Secondary relay	Przekaźnik drugi
+Activation RPM	Obroty aktywacji
+Activation load	Obciążenie aktywacji
+Activation TPS	TPS aktywacji
+RPM hysteresis	Histereza obrotów
+Load hysteresis	Histereza obciążenia
+TPS hysteresis	Histereza TPS
+PWM pressure control	Regulacja ciśnienia PWM
+Minimum active duty	Minimalne wypełnienie pracy
+Maximum / prime duty	Maksymalne / zalewania wypełnienie
+P gain	Wzmocnienie P
+I gain	Wzmocnienie I
+D gain	Wzmocnienie D
+Minimum PID correction	Minimalna korekta PID
+Maximum PID correction	Maksymalna korekta PID
+Minimum integral correction	Minimalna korekta całki
+Maximum integral correction	Maksymalna korekta całki
+Low-demand pressure relief	Upust ciśnienia przy małym zapotrzebowaniu
+Relief below injected mass	Upust poniżej wtryskiwanej masy
+Engage overpressure	Próg nadciśnienia
+Recovery overpressure	Powrót z nadciśnienia
+Main relay output	Wyjście przekaźnika głównego
+microRusEFI main relay control is hard wired on pin #29	Sterowanie przekaźnikiem głównym microRusEFI jest na stałe na pinie #29
+Main Relay Disable Time	Opóźnienie wyłączenia przekaźnika głównego
+Test Main Relay	Test przekaźnika głównego
+Starter Disable	Blokada rozrusznika
+Test Starter Disable	Test blokady rozrusznika
+Starter Control	Sterowanie rozrusznikiem
+Require Foot On Pedal To Crank	Rozruch wymaga nogi na pedale
+Start/Stop Button input	Wejście przycisku Start/Stop
+Start/Stop Button input mode	Tryb wejścia Start/Stop
+Start Button	Przycisk Start
+Start cranking maximum time	Maksymalny czas kręcenia
+Suppress On Start Up (Ms)	Wstrzymaj po włączeniu (ms)
+Test Starter Relay	Test przekaźnika rozrusznika
+Settings	Ustawienia
+Minimum battery voltage	Minimalne napięcie akumulatora
+Maximum battery voltage	Maksymalne napięcie akumulatora
+Minimum MAP voltage	Minimalne napięcie MAP
+Maximum MAP voltage	Maksymalne napięcie MAP
+Minimum IAT voltage	Minimalne napięcie IAT
+Maximum IAT voltage	Maksymalne napięcie IAT
+Minimum TPS voltage	Minimalne napięcie TPS
+Maximum TPS voltage	Maksymalne napięcie TPS
+Pulse Mode	Tryb impulsowy
+Pulse duration	Czas impulsu
+Pulse per Rev	Impulsów na obrót
+Speedometer output	Wyjście prędkościomierza
+Pulse per km	Impulsów na km
+Test frequency	Częstotliwość testu
+Test Speedo	Test prędkościomierza
+Trigger error LED	Dioda błędu triggera
+Select the nearest sensor for each cylinder	Wybierz najbliższy czujnik dla każdego cylindra
+Sense	Wykrywanie
+Knock sensing	Wykrywanie spalania stukowego
+Cylinder Bore	Średnica cylindra
+Estimated Knock Frequency	Szacowana częstotliwość stuku
+Detection mode	Tryb wykrywania
+Detection Window Start	Początek okna wykrywania
+Sampling Duration	Czas próbkowania
+Enable Knock Spectrogram	Włącz spektrogram stuku
+Enable Knock Spectrogram Filter	Włącz filtr spektrogramu
+Knock Spectrum Sensitivity	Czułość widma stuku
+Response	Reakcja
+Retard Aggression	Agresywność cofania
+Retard Reapply Rate	Szybkość przywracania wyprzedzenia
+Fuel Trim Aggression	Agresywność korekty paliwa
+Fuel Trim Reapply Rate	Szybkość przywracania korekty paliwa
+Fuel Trim	Korekta paliwa
+Suppress Min Tps	Wyłącz poniżej TPS
+Software Knock	Programowe wykrywanie stuku
+I2C1 settings	Ustawienia I2C1
+Bus speed	Prędkość magistrali
+I2C2 settings	Ustawienia I2C2
+I2C3 settings	Ustawienia I2C3
+I2C4 settings	Ustawienia I2C4
+SPI1 settings	Ustawienia SPI1
+MOSI mode	Tryb MOSI
+MISO mode	Tryb MISO
+SCK mode	Tryb SCK
+SPI2 settings	Ustawienia SPI2
+SPI3 settings	Ustawienia SPI3
+SPI4 settings	Ustawienia SPI4
+SPI5 settings	Ustawienia SPI5
+SPI6 settings	Ustawienia SPI6
+I2C buses settings	Ustawienia magistral I2C
+PCA9685 GPO extender	Ekspander GPO PCA9685
+If enabled driver will handle 16 outputs starting from 'Ext Chip 0 IO 1'	Po włączeniu obsłuży 16 wyjść od 'Ext Chip 0 IO 1'
+I2C bus	Magistrala I2C
+I2C address (7 bit, dec)	Adres I2C (7 bit, dziesiętnie)
+Outputs inverted	Wyjścia odwrócone
+Open drain outputs	Wyjścia typu open drain
+SPI buses settings	Ustawienia magistral SPI
+SPI devices settings	Ustawienia urządzeń SPI
+Use SPI accelerometer	Użyj akcelerometru SPI
+Check above load	Sprawdzaj powyżej obciążenia
+and above TPS	i powyżej TPS
+and above RPM	i powyżej obrotów
+and after delay	i po opóźnieniu
+Then cut fuel until:	Wtedy odetnij paliwo, aż:
+Load less than	Obciążenie poniżej
+and TPS less than	i TPS poniżej
+and RPM less than	i obroty poniżej
+Lambda Difference Table	Tablica różnicy lambdy
+Lambda Protection	Zabezpieczenie lambda
+Engine-wide (not per-cylinder) misfire detection at idle. Latches the check-engine light (P0300) once the count threshold is reached.	Wykrywanie wypadania zapłonów całego silnika (nie na cylinder) na jałowym. Zapala check engine (P0300) po osiągnięciu progu.
+Enable misfire detection	Włącz wykrywanie wypadania zapłonów
+Count threshold (latches MIL)	Próg liczby (zapala MIL)
+Min flagged firings in window	Min. oznaczonych zapłonów w oknie
+Window size (recent firings)	Rozmiar okna (ostatnie zapłony)
+K multiplier (sensitivity)	Mnożnik K (czułość)
+Window start (deg after TDC)	Początek okna (st. po GMP)
+Window end (deg after TDC)	Koniec okna (st. po GMP)
+EMA alpha decel (engine slowing)	EMA alfa zwalniania
+EMA alpha accel (engine faster)	EMA alfa przyspieszania
+Wobble alpha rise (engine rougher)	Alfa narastania nierówności
+Wobble alpha fall (engine smoother)	Alfa opadania nierówności
+Settle cycles before detection	Cykle uspokojenia przed wykrywaniem
+Activation Delay	Opóźnienie aktywacji
+Do not control below RPM	Nie steruj poniżej obrotów
+Do not control below CLT	Nie steruj poniżej CLT
+VVT solenoid intake cams control direction	Kierunek sterowania wałków dolotu
+VVT solenoid exhaust cams control direction	Kierunek sterowania wałków wydechu
+Intake PID	PID dolotu
+Hold Duty	Wypełnienie podtrzymania
+P factor	Człon P
+I factor	Człon I
+D factor	Człon D
+Bench bank 1	Test bank 1
+Bench bank 2	Test bank 2
+Exhaust PID	PID wydechu
+Advanced Mode	Tryb zaawansowany
+Intake Advanced Curves	Zaawansowane krzywe dolotu
+Exhaust Advanced Curves	Zaawansowane krzywe wydechu
+VVT Advanced Mode	Tryb zaawansowany VVT
+VVT Configuration & PID	Konfiguracja i PID VVT
+Only for advanced power management wiring	Tylko dla instalacji z zaawansowanym zarządzaniem zasilaniem
+Battery Settings	Ustawienia akumulatora
+Battery Input Divider Coefficient	Współczynnik dzielnika napięcia akumulatora
+Alternator Settings	Ustawienia alternatora
+Enabled	Włączone
+Control output	Wyjście sterujące
+Control output mode	Tryb wyjścia sterującego
+A/C duty adder	Dodatek wypełnienia od AC
+PID control	Regulacja PID
+offset	przesunięcie
+iTerm min	Człon I min
+iTerm max	Człon I maks
+Battery and Alternator Settings	Ustawienia akumulatora i alternatora
+Speed sensor	Czujnik prędkości
+Filter parameter	Parametr filtra
+Wheel revolutions per kilometer	Obroty koła na kilometr
+Speed sensor gear ratio	Przełożenie czujnika prędkości
+Speed sensor tooth count	Liczba zębów czujnika prędkości
+CAN Vehicle Speed	Prędkość pojazdu po CAN
+Enable CAN VSS	Włącz VSS po CAN
+CAN VSS type	Typ VSS po CAN
+CAN VSS scaling	Skalowanie VSS po CAN
+Gear Detection	Wykrywanie biegu
+Speed Source	Źródło prędkości
+RPM Source	Źródło obrotów
+Output Shaft Speed Pin	Pin prędkości wału wyjściowego
+Output Shaft Speed Tooth Count	Liczba zębów wału wyjściowego
+Output Shaft Speed Filter	Filtr prędkości wału wyjściowego
+Final drive ratio	Przełożenie główne
+Forward gear count	Liczba biegów do przodu
+1st gear	1. bieg
+2nd gear	2. bieg
+3rd gear	3. bieg
+4th gear	4. bieg
+5th gear	5. bieg
+6th gear	6. bieg
+7th gear	7. bieg
+8th gear	8. bieg
+Slip Detection	Wykrywanie poślizgu
+Slip RPM Source	Źródło obrotów dla poślizgu
+Slip Minimum Speed	Minimalna prędkość dla poślizgu
+Analog Input Settings	Ustawienia wejść analogowych
+Grab baro value from MAP	Pobierz ciśnienie baro z MAP
+Calibration Primary Serial	Główny port szeregowy
+Rx and Tx pins are hardcoded and cannot be changed	Piny Rx i Tx są na stałe i nie można ich zmienić
+Calibration Secondary Serial	Drugi port szeregowy
+Console UART (set Off to stop text on TS link)	UART konsoli (ustaw Off, by nie zakłócać łącza TS)
+TX pin	Pin TX
+RX pin	Pin RX
+Primary CAN	Główna CAN
+Verbose Can	Gadatliwa CAN
+Secondary CAN	Druga CAN
+Verbose Can2	Gadatliwa CAN2
+CAN Bus	Magistrala CAN
+CAN dash type	Typ deski po CAN
+Inertia Measurement Unit	Jednostka bezwładnościowa (IMU)
+CAN read enabled	Odczyt CAN włączony
+CAN write enabled	Zapis CAN włączony
+Enable rusEFI CAN broadcast	Włącz rozgłaszanie CAN rusEFI
+Board state broadcast	Rozgłaszanie stanu płytki
+rusEFI CAN data bus	Magistrala danych CAN rusEFI
+rusEFI CAN data base address	Adres bazowy danych CAN rusEFI
+rusEFI CAN data address type	Typ adresu danych CAN rusEFI
+rusEFI CAN data period	Okres danych CAN rusEFI
+CAN Bus Communication	Komunikacja CAN
+Listen bus (excl. ECU messages)	Magistrala nasłuchu (bez komunikatów ECU)
+Include frames we send	Uwzględnij wysyłane ramki
+ECU should handle what sniffer say	ECU reaguje na podsłuchane ramki
+Transmit Frames	Wysyłane ramki
+Sniffer Tx CAN bus	Magistrala CAN nadawania sniffera
+CAN Bus sniffer	Sniffer CAN
+Include CAN bus in trace	Uwzględnij CAN w śladzie
+SD Card Interface	Interfejs karty SD
+SD Card Logging	Zapis na kartę SD
+CS Pin	Pin CS
+rusEFI logs to SD when powered without USB connected	rusEFI zapisuje na SD, gdy zasilany bez USB
+and USB not connected for 15 seconds	i USB nie jest podłączone przez 15 sekund
+OR when Always start in Logging mode is enabled	LUB gdy włączone jest "zawsze startuj w trybie zapisu"
+rusEFI connects SD to your PC when powered by USB	rusEFI udostępnia SD komputerowi, gdy zasilany z USB
+Always start in Logging mode	Zawsze startuj w trybie zapisu
+SD logger mode	Tryb rejestratora SD
+MLG logger rate	Częstotliwość zapisu MLG
+DTC Shot	Zapis przy kodzie błędu
+SD Conditional Logging	Warunkowy zapis na SD
+Only log while conditions are met, e.g. for dyno pulls / launches	Zapisuj tylko, gdy spełnione warunki, np. hamownia / starty
+Conditional logging	Zapis warunkowy
+Start RPM	Obroty startu
+Stop RPM (hysteresis, < start)	Obroty stopu (histereza, < start)
+Stop delay	Opóźnienie zatrzymania
+Also require TPS above (0 = ignore)	Wymagaj też TPS powyżej (0 = ignoruj)
+Also require MAP above (0 = ignore)	Wymagaj też MAP powyżej (0 = ignoruj)
+Also require speed above (0 = ignore)	Wymagaj też prędkości powyżej (0 = ignoruj)
+Toggle button pin (overrides RPM)	Pin przycisku przełączania (nadpisuje obroty)
+Toggle button mode	Tryb przycisku przełączania
+SD commands	Polecenia SD
+Mount to PC	Zamontuj w PC
+Mount to ECU	Zamontuj w ECU
+Unmount	Odmontuj
+Format	Formatuj
+Fail reports	Raporty błędów
+Executed only when SD card is mounted to ECU	Wykonywane tylko, gdy karta SD jest zamontowana w ECU
+Remove all fail reports	Usuń wszystkie raporty błędów
+SD Card	Karta SD
+Trigger Input Mode	Tryb wejścia triggera
+Reinitialize	Zainicjuj ponownie
+rusEFI Console Settings	Ustawienia konsoli rusEFI
+Engine Sniffer Threshold	Próg podglądu silnika
+Fuel strategy	Strategia paliwowa
+Baro-compensated MAP load axis	Oś obciążenia MAP z korekcją baro
+Injector Duty Cycle Limiter	Ogranicznik wypełnienia wtryskiwaczy
+Instantaneous injector duty cycle limit	Limit chwilowego wypełnienia wtryskiwaczy
+Sustained injector duty cycle limit	Limit ciągłego wypełnienia wtryskiwaczy
+Sustained injector duty cycle delay	Opóźnienie limitu ciągłego
+Limits	Limity
+Cut fuel on RPM limit	Odcinaj paliwo na limicie obrotów
+Cut spark on RPM limit	Odcinaj iskrę na limicie obrotów
+Use Engine Temperature RPM limit curve	Użyj krzywej limitu obrotów od temperatury silnika
+RPM hard limit	Twardy limit obrotów
+RPM limit hysteresis	Histereza limitu obrotów
+Boost cut pressure	Ciśnienie odcięcia doładowania
+Boost cut pressure hysteresis	Histereza odcięcia doładowania
+Soft RPM Limit	Miękki limit obrotów
+Timing retard	Opóźnienie zapłonu
+Fuel added	Dodane paliwo
+After start Minimum oil pressure	Minimalne ciśnienie oleju po starcie
+Running engine Low oil pressure	Niskie ciśnienie oleju w pracy
+Running engine protection timeout	Czas do zabezpieczenia silnika w pracy
+High oil pressure protection timeout	Czas do zabezpieczenia przed wysokim ciśnieniem oleju
+Electronic Throttle Limiting	Ograniczanie przepustnicą elektroniczną
+Smoothly close the throttle to limit RPM.	Płynnie przymykaj przepustnicę, by ograniczyć obroty.
+Soft limiter start	Początek miękkiego limitu
+Soft limiter range	Zakres miękkiego limitu
+Engine Temperature RPM Limit	Limit obrotów od temperatury silnika
+Number of cylinders	Liczba cylindrów
+Displacement	Pojemność skokowa
+Tuning View	Widok strojenia
+Lambda display	Wyświetlanie lambdy
+After changing this configuration, it is recommended to create a new project due to a limitation in TS.	Po tej zmianie zalecane jest utworzenie nowego projektu (ograniczenie TS).
+Temperature/Pressure display	Wyświetlanie temperatury/ciśnienia
+Base Settings	Ustawienia podstawowe
+Car mass	Masa auta
+Cargo mass	Masa ładunku
+Drag coefficient	Współczynnik oporu
+Frontal car area	Powierzchnia czołowa auta
+Sae Corrections	Korekcje SAE
+Air temperature	Temperatura powietrza
+Relative air humidity	Wilgotność względna powietrza
+Atmospheric pressure	Ciśnienie atmosferyczne
+Wheels	Koła
+Disc diameter	Średnica felgi
+Tyre height	Wysokość opony
+Tire width	Szerokość opony
+Gears	Biegi
+Primary reduction	Przełożenie pierwotne
+Gear ratio	Przełożenie biegu
+Final drive	Przełożenie końcowe
+Virtual Dyno Settings	Ustawienia wirtualnej hamowni
+Rpm trim window	Okno przycięcia obrotów
+Injection mode	Tryb wtrysku
+Fuel Source For Cranking	Źródło paliwa przy rozruchu
+Timing Advance mode	Tryb wyprzedzenia zapłonu
+Fixed cranking advance	Stałe wyprzedzenie przy rozruchu
+Fixed Cranking Dwell	Stałe ładowanie przy rozruchu
+Priming fuel pulse	Impuls zalewowy
+Priming delay	Opóźnienie zalewania
+Flood clear	Usuwanie zalania
+Faster engine spin-up	Szybsze rozkręcanie silnika
+Use Advance Corrections for cranking	Używaj korekt wyprzedzenia przy rozruchu
+Flex Fuel compensation (cranking + priming)	Kompensacja flex fuel (rozruch + zalewanie)
+Cranking Settings	Ustawienia rozruchu
+Cranking RPM limit	Limit obrotów rozruchu
+Strategy and integration	Strategia i integracja
+Accel Enrichment Mode	Tryb wzbogacenia przy przyspieszaniu
+Suspend corrections after VE edits	Wstrzymaj korekty po edycji VE
+Pause STFT learning after acceleration	Wstrzymaj uczenie STFT po przyspieszeniu
+Changing MS/Percent Adder reinterprets table values without conversion.	Zmiana dodatku ms/procent interpretuje tablicę na nowo bez przeliczenia.
+TPS event detection	Wykrywanie zdarzeń TPS
+TPS opening threshold	Próg otwierania TPS
+TPS history window	Okno historii TPS
+TPS closing threshold	Próg zamykania TPS
+Deceleration coefficient	Współczynnik zubożenia przy zwalnianiu
+Lua event detection	Wykrywanie zdarzeń w Lua
+The script controls event detection, magnitude and decay.	Skrypt steruje wykrywaniem, wielkością i zanikaniem.
+Native TPS detection and pump settings do not shape Lua AE.	Wbudowane wykrywanie TPS i pompka nie wpływają na AE w Lua.
+Accelerator pump	Pompka przyspieszająca
+Cycles per fuel portion	Cykli na porcję paliwa
+Fuel portion divisor	Dzielnik porcji paliwa
+Period 3 / divisor 1 spreads a portion across three cycles.	Okres 3 / dzielnik 1 rozkłada porcję na trzy cykle.
+Period 1 / divisor 2 delivers diminishing portions: 1/2, 1/4, 1/8...	Okres 1 / dzielnik 2 daje malejące porcje: 1/2, 1/4, 1/8...
+Selected TPS event	Wybrane zdarzenie TPS
+Live inputs	Wartości na żywo
+Fractional pump - last calculated values	Pompka ułamkowa - ostatnie obliczone wartości
+Intermediate values can retain their last calculation when AE is suspended.	Wartości pośrednie mogą pokazywać ostatnie obliczenie, gdy AE jest wstrzymane.
+Calculated enrichment	Obliczone wzbogacenie
+MS Adder: milliseconds. Percent Adder: fraction (0.20 = +20% in sequential).	Dodatek MS: milisekundy. Dodatek procentowy: ułamek (0.20 = +20% w sekwencji).
+Table -> fractional pump -> RPM -> flex -> injection-mode scaling.	Tablica -> pompka ułamkowa -> obroty -> flex -> skalowanie trybu wtrysku.
+MAP used by prediction	MAP używany w predykcji
+Manifold pressure	Ciśnienie w kolektorze
+Estimated MAP is pressure in kPa, not an extra-fuel amount.	Szacowany MAP to ciśnienie w kPa, a nie dodatkowe paliwo.
+Measured MAP catching up or throttle closing can end prediction early.	Doganianie przez zmierzony MAP lub zamknięcie przepustnicy może wcześniej zakończyć predykcję.
+A higher estimate can restart the transition.	Wyższa estymata może wznowić przejście.
+Automatic TPS history	Automatyczna historia TPS
+The highest duration in this curve automatically sizes TPS history.	Najdłuższy czas w tej krzywej ustala rozmiar historii TPS.
+At the current RPM, the interpolated value sets the MAP transition duration.	Wartość przy bieżących obrotach ustala czas przejścia MAP.
+Speed Density uses this table when the MAP sensor reading is invalid.	Speed Density używa tej tablicy, gdy odczyt MAP jest nieprawidłowy.
+The predictive blend-duration curve does not apply to this fallback.	Krzywa czasu mieszania predykcji nie dotyczy tego trybu zastępczego.
+MAP prediction requirements	Wymagania predykcji MAP
+MAP Prediction requires Speed Density and valid measured MAP.	Predykcja MAP wymaga Speed Density i poprawnego pomiaru MAP.
+The selected fuel algorithm does not apply predictive MAP correction.	Wybrany algorytm paliwowy nie stosuje predykcji MAP.
+Native MS/Percent adders are also disabled while MAP Prediction is selected.	Wbudowane dodatki ms/procent są też wyłączone przy predykcji MAP.
+Lua AE instructions	Instrukcje AE w Lua
+Use setAccelEnrichment(grams): extra fuel per cylinder per engine cycle.	Użyj setAccelEnrichment(gramy): dodatkowe paliwo na cylinder na cykl.
+Refresh before 200 ms, normally every onTick. Zero disables the correction.	Odświeżaj przed upływem 200 ms, zwykle w każdym onTick. Zero wyłącza korektę.
+An expired request contributes zero, with no native-AE fallback.	Przeterminowane żądanie daje zero, bez przejścia na wbudowane AE.
+Stopped/cranking operation, DFCO and VE-tuning detection suppress application.	Postój/rozruch, DFCO i wykrycie strojenia VE wstrzymują stosowanie.
+The script controls TPS detection, RPM and flex compensation.	Skrypt sam obsługuje wykrywanie TPS, obroty i kompensację flex.
+Zero alone does not distinguish a zero, expired or suppressed request.	Samo zero nie rozróżnia żądania zerowego, przeterminowanego i wstrzymanego.
+Fuel-film model	Model filmu paliwa
+Wall fueling model type	Typ modelu zwilżania ścianek
+Evaporation time constant - tau	Stała czasowa odparowania - tau
+Fuel deposition fraction - beta	Frakcja osadzania paliwa - beta
+Wall wetting is independent of the AE strategy.	Zwilżanie ścianek jest niezależne od strategii AE.
+Flex multipliers: see Flex fuel transient compensation.	Mnożniki flex: patrz kompensacja przejściowa flex fuel.
+Base time constant versus CLT, multiplied by the MAP correction.	Bazowa stała czasowa wg CLT, mnożona przez korekcję MAP.
+Evaporation	Odparowanie
+Base deposition fraction versus CLT, multiplied by the MAP correction.	Bazowa frakcja osadzania wg CLT, mnożona przez korekcję MAP.
+Fuel deposition	Osadzanie paliwa
+First injection event - last calculated values	Pierwsze zdarzenie wtrysku - ostatnie obliczone wartości
+Values describe injection event 0, not an all-cylinder total.	Wartości dotyczą wtrysku 0, a nie sumy wszystkich cylindrów.
+Correction can retain its last value during bypass.	Korekta może zachować ostatnią wartość podczas pomijania.
+Advanced MAP curves apply when the ECU has a registered MAP sensor.	Zaawansowane krzywe MAP działają, gdy ECU ma czujnik MAP.
+Enable transient compensation	Włącz kompensację przejściową
+Controls additive TPS AE and fuel-film tau/beta multipliers.	Steruje dodatkiem AE od TPS i mnożnikami tau/beta filmu paliwa.
+Additive AE compensation works independently of wall correction.	Kompensacja dodatku AE działa niezależnie od korekcji ścianek.
+Base stoichiometry, cranking and priming are configured separately.	Stechiometrię, rozruch i zalewanie ustawia się osobno.
+All three tables share their coolant and ethanol bins.	Wszystkie trzy tablice mają te same progi temperatury i etanolu.
+Multiplier 1.00 is neutral. Invalid readings use 50% ethanol / 90 C.	Mnożnik 1.00 jest neutralny. Błędne odczyty: 50% etanolu / 90 C.
+This table is ignored by MAP Prediction and Lua.	Ta tablica jest ignorowana przez predykcję MAP i Lua.
+Applies in both wall models and all AE modes. Above 1 slows evaporation.	Działa w obu modelach ścianek i wszystkich trybach AE. Powyżej 1 spowalnia odparowanie.
+Applies in both wall models and all AE modes. Above 1 increases deposition.	Działa w obu modelach ścianek i wszystkich trybach AE. Powyżej 1 zwiększa osadzanie.
+Flex inputs and last evaluated multipliers	Wejścia flex i ostatnio obliczone mnożniki
+Bypassed paths may retain their last evaluated multipliers.	Pominięte ścieżki mogą zachować ostatnie mnożniki.
+E0 and sensor errors do not hide this screen.	E0 i błędy czujnika nie ukrywają tego ekranu.
+aux valve #1	zawór pomocniczy #1
+aux valve #2	zawór pomocniczy #2
+Setting	Ustawienie
+Use rusEFI console for Lua script editing	Do edycji skryptów Lua użyj konsoli rusEFI
+Set number is not associated with the output number.	Numer zestawu nie jest związany z numerem wyjścia.
+Set number, only the cell number with some numbers.	Numer zestawu to tylko numer komórki z liczbami.
+Name #1	Nazwa #1
+Setting #1	Ustawienie #1
+Name #2	Nazwa #2
+Setting #2	Ustawienie #2
+Name #3	Nazwa #3
+Setting #3	Ustawienie #3
+Name #4	Nazwa #4
+Setting #4	Ustawienie #4
+Name #5	Nazwa #5
+Setting #5	Ustawienie #5
+Name #6	Nazwa #6
+Setting #6	Ustawienie #6
+Script Settings	Ustawienia skryptu
+Read these with getAuxDigital(0) etc	Odczyt przez getAuxDigital(0) itd.
+Digital #1	Cyfrowe #1
+Digital #2	Cyfrowe #2
+Digital #3	Cyfrowe #3
+Digital #4	Cyfrowe #4
+Digital #5	Cyfrowe #5
+Digital #6	Cyfrowe #6
+Digital #7	Cyfrowe #7
+Digital #8	Cyfrowe #8
+Mode #1	Tryb #1
+Mode #2	Tryb #2
+Mode #3	Tryb #3
+Mode #4	Tryb #4
+Mode #5	Tryb #5
+Mode #6	Tryb #6
+Mode #7	Tryb #7
+Mode #8	Tryb #8
+Lua Digital Aux Inputs	Pomocnicze wejścia cyfrowe Lua
+Lua Outputs	Wyjścia Lua
+Call startPwm to initialize, then call	Wywołaj startPwm, aby zainicjować, potem
+setPwmDuty and setPwmFreq to vary duty/freq	setPwmDuty i setPwmFreq do zmiany wypełnienia/częstotliwości
+See rusefi.com/s/lua for more info	Więcej na rusefi.com/s/lua
+output #0	wyjście #0
+output #1	wyjście #1
+output #2	wyjście #2
+output #3	wyjście #3
+output #4	wyjście #4
+output #5	wyjście #5
+output #6	wyjście #6
+output #7	wyjście #7
+TCU Enabled	TCU włączone
+Gear Controller	Sterownik biegów
+Transmission Controller	Sterownik skrzyni
+Shift Solenoids	Elektrozawory zmiany biegów
+Solenoid 1 output	Wyjście elektrozaworu 1
+Solenoid 1 output Mode	Tryb wyjścia elektrozaworu 1
+Solenoid 2 output	Wyjście elektrozaworu 2
+Solenoid 2 output Mode	Tryb wyjścia elektrozaworu 2
+Solenoid 3 output	Wyjście elektrozaworu 3
+Solenoid 3 output Mode	Tryb wyjścia elektrozaworu 3
+Solenoid 4 output	Wyjście elektrozaworu 4
+Solenoid 4 output Mode	Tryb wyjścia elektrozaworu 4
+Solenoid 5 output	Wyjście elektrozaworu 5
+Solenoid 5 output Mode	Tryb wyjścia elektrozaworu 5
+Solenoid 6 output	Wyjście elektrozaworu 6
+Solenoid 6 output Mode	Tryb wyjścia elektrozaworu 6
+3-2 Solenoid output	Wyjście elektrozaworu 3-2
+3-2 Solenoid output mode	Tryb wyjścia elektrozaworu 3-2
+3-2 Solenoid Frequency	Częstotliwość elektrozaworu 3-2
+Other Solenoids	Inne elektrozawory
+TCC On/Off Solenoid Pin	Pin elektrozaworu TCC wł./wył.
+TCC On/Off Solenoid Pin Mode	Tryb pinu TCC wł./wył.
+TCC PWM Solenoid Pin	Pin PWM elektrozaworu TCC
+TCC PWM Solenoid Pin Mode	Tryb pinu PWM TCC
+TCC PWM Solenoid Frequency	Częstotliwość PWM TCC
+Pressure Control Solenoid Pin	Pin elektrozaworu regulacji ciśnienia
+Pressure Control Solenoid Pin Mode	Tryb pinu regulacji ciśnienia
+Pressure Control Solenoid Frequency	Częstotliwość elektrozaworu ciśnienia
+Shift Settings	Ustawienia zmiany biegów
+Assumed Shift Time	Zakładany czas zmiany
+Switch/Button Shift	Zmiana przełącznikiem/przyciskiem
+Upshift Pin Mode	Tryb pinu w górę
+Downshift Pin Mode	Tryb pinu w dół
+Input Speed Sensor	Czujnik prędkości wejściowej
+Input Pin	Pin wejściowy
+Tooth Count	Liczba zębów
+Range Selector Inputs	Wejścia wybieraka zakresu
+Analog Bias Resistor	Analogowy rezystor bias
+Pulldown?	Ściąganie do masy?
+Analog Pin 1	Pin analogowy 1
+Digital Pin 1	Pin cyfrowy 1
+Digital Pin 1 Mode	Tryb pinu cyfrowego 1
+Analog Pin 2	Pin analogowy 2
+Digital Pin 2	Pin cyfrowy 2
+Digital Pin 2 Mode	Tryb pinu cyfrowego 2
+Analog Pin 3	Pin analogowy 3
+Digital Pin 3	Pin cyfrowy 3
+Digital Pin 3 Mode	Tryb pinu cyfrowego 3
+Analog Pin 4	Pin analogowy 4
+Digital Pin 4	Pin cyfrowy 4
+Digital Pin 4 Mode	Tryb pinu cyfrowego 4
+Transmission Settings	Ustawienia skrzyni
+Gear Selection Settings	Ustawienia wyboru biegu
+Line Pressure Per Gear Steady State	Ciśnienie liniowe na biegu (ustalone)
+TCC Lock/Unlock Speed	Prędkość blokady TCC
+Line Pressure Per Shift	Ciśnienie liniowe przy zmianie
+Digital Cell Values	Wartości komórek cyfrowych
+0 = this pin must be low to reach this state	0 = pin musi być niski, by osiągnąć ten stan
+1 = this pin must be high to reach this state	1 = pin musi być wysoki, by osiągnąć ten stan
+2 = this pin is ignored for reaching this state	2 = pin ignorowany dla tego stanu
+3+ = this state is unreachable	3+ = stan nieosiągalny
+Range Selector Input Matrix	Macierz wejść wybieraka
+Control Mode	Tryb sterowania
+Output Mode	Tryb wyjścia
+Bench Test Boost Solenoid	Test elektrozaworu doładowania
+Frequency	Częstotliwość
+Safe duty cycle	Bezpieczne wypełnienie
+No boost control below RPM	Brak sterowania doładowaniem poniżej obrotów
+No boost control below TPS	Brak sterowania doładowaniem poniżej TPS
+No boost control below MAP	Brak sterowania doładowaniem poniżej MAP
+Y Axis	Oś Y
+Enable closed loop above	Włącz pętlę zamkniętą powyżej
+P Gain	Wzmocnienie P
+I Gain	Wzmocnienie I
+D Gain	Wzmocnienie D
+Min adjustment	Min. korekta
+Max adjustment	Maks. korekta
+Base CAN identifier	Bazowy identyfikator CAN
+VSS settings	Ustawienia VSS
+Load override	Nadpisanie obciążenia
+Override Lambda table load axis	Nadpisz oś obciążenia tablicy lambda
+PID settings	Ustawienia PID
+ETB Idle	ETB na biegu jałowym
+Base ETB settings	Podstawowe ustawienia ETB
+Disable ETB if engine is stopped	Wyłącz ETB przy zgaszonym silniku
+PWM Frequency	Częstotliwość PWM
+Minimum ETB position	Minimalna pozycja ETB
+Maximum ETB position	Maksymalna pozycja ETB
+ETB Jam detection settings	Wykrywanie zacięcia ETB
+Jam detection error max	Maks. błąd wykrywania zacięcia
+Jam detection timeout period	Czas wykrywania zacięcia
+Disables jam detection for testing until the next power cycle	Wyłącza wykrywanie zacięcia do testów, do wyłączenia zasilania
+Temporarily disable jam detection	Tymczasowo wyłącz wykrywanie zacięcia
+ETB 1 TPS sensor calibration	Kalibracja TPS ETB 1
+First step: calibrate TPS and hit 'Burn'	Krok 1: skalibruj TPS i naciśnij 'Burn'
+Should first OPEN, then CLOSE	Najpierw powinna się OTWORZYĆ, potem ZAMKNĄĆ
+Please check with your eyes that throttle first OPENS and then CLOSES	Sprawdź wzrokiem, że przepustnica najpierw się OTWIERA, potem ZAMYKA
+If order is reversed swap ETB+/ETB- wires	Jeśli kolejność jest odwrotna, zamień przewody ETB+/ETB-
+Bench test: opens ETB 300ms, no ignition/sensors needed	Test: otwiera ETB na 300 ms, bez zapłonu i czujników
+Bench Test ETB 1 (open 300ms)	Test ETB 1 (otwarcie 300 ms)
+ETB 2 TPS sensor calibration	Kalibracja TPS ETB 2
+Bench Test ETB 2 (open 300ms)	Test ETB 2 (otwarcie 300 ms)
+Sensor/PID autotune	Autostrojenie czujnika/PID
+Second step: calibrate PID	Krok 2: skalibruj PID
+Run PID calibration for 10..15 seconds and press Stop	Uruchom kalibrację PID na 10-15 sekund i naciśnij Stop
+Autotune executed for ETB 1 only, values applied for all ETBs	Autostrojenie tylko dla ETB 1, wartości stosowane dla wszystkich
+Start ETB PID Autotune	Start autostrojenia PID ETB
+Stop ETB PID Autotune	Stop autostrojenia PID ETB
+Electronic Throttle Body	Elektroniczna przepustnica
+This PID is controlling how EWG Actuator DC motor reaches desired position	Ten PID steruje dojściem silnika DC siłownika EWG do zadanej pozycji
+This section is for advanced users only!	Ta sekcja tylko dla zaawansowanych!
+No one lives here	Tu nikogo nie ma
+Sensor autotune	Autostrojenie czujnika
+First step: calibrate EWG position sensor and hit 'Burn'	Krok 1: skalibruj czujnik pozycji EWG i naciśnij 'Burn'
+Auto Calibrate EWG	Autokalibracja EWG
+Spark #1	Iskra #1
+Spark #2	Iskra #2
+Spark #3	Iskra #3
+Spark #4	Iskra #4
+Spark #5	Iskra #5
+Spark #6	Iskra #6
+Spark #7	Iskra #7
+Spark #8	Iskra #8
+Misc	Różne
+Idle Air Valve	Zawór powietrza biegu jałowego
+Idle Second Air Valve	Drugi zawór powietrza jałowego
+Stop Engine	Zatrzymaj silnik
+Write Config	Zapisz konfigurację
+Reboot ECU	Restart ECU
+Reset to DFU	Restart do DFU
+No flash Burn mode	Tryb bez zapisu do flash
+Bench Test & Commands	Testy i polecenia
+Legacy 2023 (stock) firmware	Starszy firmware 2023 (fabryczny)
+Please connect exactly one wideband controller before pressing this button!	Przed naciśnięciem podłącz dokładnie jeden sterownik szerokopasmowy!
+Please do not use if you already have 2025+ FW in your WBO	Nie używaj, jeśli WBO ma już firmware 2025+
+Update 2023 Firmware to 2026	Aktualizuj firmware 2023 do 2026
+2025/2026 firmware	Firmware 2025/2026
+Target device HW ID	ID sprzętu urządzenia docelowego
+Ping/Get FW version	Ping / odczytaj wersję
+Required CAN ID	Wymagane ID CAN
+Set Index	Ustaw indeks
+Update to 2026-01 Firmware	Aktualizuj do firmware 2026-01
+Flash FW from SD card	Wgraj firmware z karty SD
+FW version and build date:	Wersja i data kompilacji:
+rusEFI Wideband 1 auto remap	Auto-mapowanie rusEFI Wideband 1
+Auto remap on start	Auto-mapowanie przy starcie
+rusEFI WBO hardware index	Indeks sprzętowy rusEFI WBO
+rusEFI WBO CAN ID	ID CAN rusEFI WBO
+rusEFI Wideband 2 auto remap	Auto-mapowanie rusEFI Wideband 2
+These buttons send a command to rusEFI controller to apply preset values	Te przyciski wysyłają do rusEFI polecenie ustawienia gotowych wartości
+Once you send the command, please reconnect to rusEFI controller in order to read fresh values	Po wysłaniu połącz się ponownie, aby odczytać nowe wartości
+Stop the engine before using these actions.	Przed tymi działaniami zgaś silnik.
+Unassign all outputs	Usuń przypisania wszystkich wyjść
+Clears configurable actuator, debug and DAC outputs, not sensor or trigger inputs.	Czyści wyjścia siłowników, debug i DAC; nie czujników ani triggera.
+CAN, SD/SPI, the main relay and fixed board wiring are preserved.	CAN, SD/SPI, przekaźnik główny i stałe okablowanie płytki zostają.
+Queues a settings save. Wait for saving to finish, then power-cycle before reusing outputs.	Zapisuje ustawienia. Poczekaj na koniec zapisu i wyłącz zasilanie przed ponownym użyciem wyjść.
+Trigger Simulator	Symulator triggera
+Enable internal trigger simulation	Włącz wewnętrzną symulację triggera
+Disable trigger simulation	Wyłącz symulację triggera
+Logic input channel 1	Wejście logiczne 1
+Logic input channel 2	Wejście logiczne 2
+Logic input channel 3	Wejście logiczne 3
+Logic input channel 4	Wejście logiczne 4
+Engine chart size	Rozmiar wykresu silnika
+Enable Engine State Machine	Włącz maszynę stanów silnika
+Driver throttle WOT threshold	Próg WOT przepustnicy kierowcy
+Transient hold time	Czas podtrzymania stanu przejściowego
+State based STFT	STFT zależne od stanu
+Acceleration threshold (RPM/s)	Próg przyspieszania (obr/s)
+Deceleration threshold (RPM/s)	Próg zwalniania (obr/s)
+RPM rate sampling window	Okno próbkowania zmiany obrotów
+Acceleration hold time	Czas podtrzymania przyspieszania
+Cold engine threshold	Próg zimnego silnika
+Hot engine threshold	Próg gorącego silnika
+Shift Recognition	Rozpoznawanie zmiany biegów
+Upshift trigger switch	Przełącznik zmiany w górę
+Downshift trigger switch	Przełącznik zmiany w dół
+Second clutch switch available	Jest drugi przełącznik sprzęgła
+Upshift confirmation	Potwierdzenie zmiany w górę
+Downshift confirmation	Potwierdzenie zmiany w dół
+Accumulator gain	Wzmocnienie akumulatora
+Accumulator decay rate	Szybkość zanikania akumulatora
+Shift latch hold time	Czas podtrzymania wykrytej zmiany
+Relatch on Clutch Down	Ponowne zatrzaśnięcie przy sprzęgle
+Accumulator snap time	Czas skoku akumulatora
+Minimum shift speed (VSS Rate)	Minimalna prędkość zmiany (z VSS)
+Decay Time	Czas zanikania
+Rolling Launch	Start w ruchu
+Activation switch pin	Pin przełącznika aktywacji
+Switch pin mode	Tryb pinu przełącznika
+Min vehicle speed to arm	Min. prędkość do uzbrojenia
+Min RPM to arm	Min. obroty do uzbrojenia
+RPM window above capture	Okno obrotów powyżej zapamiętanych
+Max RPM ceiling (clamp)	Maks. pułap obrotów
+Timing retard while held	Opóźnienie zapłonu przy trzymaniu
+Fuel adder while held	Dodatek paliwa przy trzymaniu
+Ramp-out time on release	Czas wygaszania po puszczeniu
+Launch Control Settings	Ustawienia Launch Control
+Also known as Rolling antilag	Zwane też rolling antilag
+Activation Mode	Tryb aktywacji
+Launch Button	Przycisk launch
+Launch Button mode	Tryb przycisku launch
+Launch RPM Threshold (0=off)	Próg obrotów launch (0=wył.)
+Speed Threshold	Próg prędkości
+Launch RPM	Obroty launch
+Launch Control Window	Okno launch control
+TPS Threshold	Próg TPS
+Use Absolute Timing at Launch	Bezwzględne wyprzedzenie przy launch
+Absolute Timing at Launch	Wyprzedzenie przy launch
+Fuel Added %	Dodane paliwo %
+Smooth Retard Mode	Tryb płynnego cofania
+Launch Corrections End RPM	Obroty końca korekt launch
+Hard Cut Mode	Tryb twardego odcięcia
+Ignition Cut	Odcięcie zapłonu
+Initial Ignition Cut %	Początkowe odcięcie zapłonu %
+Final Ignition Cut % Before launch	Końcowe odcięcie zapłonu % przed startem
+Fuel Cut	Odcięcie paliwa
+Torque Reduction Button	Przycisk redukcji momentu
+Clutch Down Mode	Tryb sprzęgła dół
+Clutch Up Mode	Tryb sprzęgła góra
+Activation	Aktywacja
+Minimal Engine Temperature	Minimalna temperatura silnika
+Torque Reduction Arming RPM	Obroty uzbrojenia redukcji momentu
+Torque Reduction Arming APP	APP uzbrojenia redukcji momentu
+Enable Shift Torque Reduction	Włącz redukcję momentu przy zmianie
+X axis	Oś X
+Digital Switch Input	Wejście przełącznika cyfrowego
+Nitrous Control Button	Przycisk sterowania nitro
+Nitrous Control Mode	Tryb sterowania nitro
+Lua Gauge	Wskaźnik Lua
+Value Meaning	Znaczenie wartości
+Arming Value	Wartość uzbrojenia
+Arming Method	Sposób uzbrojenia
+Nitrous Relay Mode	Tryb przekaźnika nitro
+Minimum Vehicle Speed	Minimalna prędkość pojazdu
+Minimum TPS	Minimalny TPS
+Maximum MAP	Maksymalny MAP
+Maximum AFR	Maksymalne AFR
+Dectivation RPM	Obroty dezaktywacji
+Dectivation RPM Window	Okno obrotów dezaktywacji
+Fuel Adder	Dodatek paliwa
+Ignition Retard	Opóźnienie zapłonu
+AntiLag/Rotational Idle Settings	Ustawienia AntiLag / rotacyjnych jałowych
+Also known as Rotational Idle	Zwane też rotacyjnym biegiem jałowym
+Switch Input	Wejście przełącznika
+ALS Button mode	Tryb przycisku ALS
+ALS timeout	Limit czasu ALS
+Min RPM	Min. obroty
+Min CLT	Min. CLT
+Idle Air Add	Dodatek powietrza jałowego
+ETB Air Add	Dodatek powietrza ETB
+Overrun/Decel Fuel Cut	Odcięcie paliwa przy hamowaniu
+Enable Fuel Cutoff	Włącz odcinanie paliwa
+Fuel cut on	Odcięcie paliwa przy
+No cut below CLT	Bez odcięcia poniżej CLT
+Cut fuel below MAP	Odcinaj paliwo poniżej MAP
+Fuel cut delay	Opóźnienie odcięcia paliwa
+Inhibit closed loop fuel after cut	Zablokuj pętlę zamkniętą po odcięciu
+Ignition retard during cut	Opóźnienie zapłonu podczas odcięcia
+After cut timing ramp-in time	Czas powrotu wyprzedzenia po odcięciu
+Overrun RPM cut above	Odcinaj powyżej obrotów
+Overrun RPM restore below	Przywróć poniżej obrotów
+Overrun vehicle speed cut above	Odcinaj powyżej prędkości
+Overrun vehicle speed restore below	Przywróć poniżej prędkości
+Overrun TPS closed threshold	Próg zamkniętej przepustnicy przy hamowaniu
+Overrun requires detected gear	Odcięcie wymaga wykrytego biegu
+Decel RPM rate threshold	Próg szybkości spadku obrotów
+RPM rate averaging window	Okno uśredniania zmian obrotów
+Enable Trailing Sparks	Włącz iskry opóźnione
+Trailing Pin 1	Pin opóźniony 1
+Trailing Pin 2	Pin opóźniony 2
+Trailing Pin 3	Pin opóźniony 3
+Trailing Pin 4	Pin opóźniony 4
+luaCanRxWorkaround CAN performance hack	obejście wydajności CAN dla Lua
+Read RPM matching VSS profile	Odczyt obrotów wg profilu VSS
+MC33810 IGN/INJ driver	Sterownik zapłonu/wtrysku MC33810
+SPI settings	Ustawienia SPI
+Chip configuration	Konfiguracja układu
+Nominal coil charge current (3..10.75)	Nominalny prąd ładowania cewki (3..10.75)
+Maximum coil charge current (6..21)	Maksymalny prąd ładowania cewki (6..21)
+Maximum dwell (IGN pins mode only)	Maksymalne ładowanie (tylko tryb pinów IGN)
+Disable auto recovery from OV/UV	Wyłącz auto-powrót po OV/UV
+Disable ING mode if you have no IGBT/MOSFETs on board and no feedback routed to IC	Wyłącz tryb ING, gdy brak IGBT/MOSFET i sprzężenia do układu
+GD0 output disable IGN mode	Wyłączenie wyjścia GD0 w trybie IGN
+GD1 output disable IGN mode	Wyłączenie wyjścia GD1 w trybie IGN
+GD2 output disable IGN mode	Wyłączenie wyjścia GD2 w trybie IGN
+GD3 output disable IGN mode	Wyłączenie wyjścia GD3 w trybie IGN
+Lua Button #1	Przycisk Lua #1
+Lua Button #2	Przycisk Lua #2
+Lua Button #3	Przycisk Lua #3
+Lua Button #4	Przycisk Lua #4
+Lua Button #5	Przycisk Lua #5
+Lua Button #6	Przycisk Lua #6
+Lua Button #7	Przycisk Lua #7
+Lua Button #8	Przycisk Lua #8
+Lua Button #9	Przycisk Lua #9
+Lua Button #10	Przycisk Lua #10
+Harley Automatic Compression Release	Automatyczny dekompresator (Harley)
+ACR is disabled after the specified number	ACR wyłącza się po podanej liczbie
+of revolutions, plus degrees of engine phase	obrotów plus stopniach fazy silnika
+Disable after revolutions	Wyłącz po obrotach
+Disable after engine phase	Wyłącz po fazie silnika
+K Line	Linia K
+VVL Relay Mode	Tryb przekaźnika VVL
+Deactivation RPM	Obroty dezaktywacji
+Deactivation RPM Window	Okno obrotów dezaktywacji
+VVL/Switched cam Control	Sterowanie VVL / przełączanymi krzywkami
+Tune pincode	Kod PIN mapy
+I understand ECU Locking	Rozumiem blokowanie ECU
+Use console for unlocking	Do odblokowania użyj konsoli
+Tune read/write pincode	Kod PIN odczytu/zapisu mapy
+Experimental/Broken	Eksperymentalne/niedziałające
+System hacks	Obejścia systemowe
+TS over CAN debug	Debug TS po CAN
+BRZ/FRS/GT86 pedal	Pedał BRZ/FRS/GT86
+Artificial Misfire	Sztuczne wypadanie zapłonu
+Always use instant RPM	Zawsze używaj chwilowych obrotów
+Modeled flow idle	Jałowy z modelem przepływu
+Max idle flow	Maks. przepływ na jałowym
+Kick-start cranking mode	Tryb rozruchu kopniakiem
+Set frequency to 0hz for on-off mode	Częstotliwość 0 Hz = tryb wł./wył.
+On above duty	Włącz powyżej wypełnienia
+Off below duty	Wyłącz poniżej wypełnienia
+Duty if error	Wypełnienie przy błędzie
+X Axis	Oś X
+Note	Uwaga
+Number of lobes	Liczba garbów
+If using VVT, which cam the pump is driven from	Przy VVT: który wałek napędza pompę
+Angle of first lobe peak	Kąt szczytu pierwszego garbu
+Valve Pin	Pin zaworu
+Valve Pin Mode	Tryb pinu zaworu
+Bench Test HPFP Valve	Test zaworu HPFP
+Valve peak current	Prąd szczytowy zaworu
+Valve hold current	Prąd podtrzymania zaworu
+Valve hold off time	Czas wyłączenia podtrzymania
+Valve maximum duration	Maksymalny czas zaworu
+Pump volume	Wydatek pompy
+Minimum angle	Minimalny kąt
+Activation angle	Kąt aktywacji
+Target decay rate	Docelowe tempo spadku
+Output diagnostic	Diagnostyka wyjść
+Experimental!,no idle air adder!	Eksperymentalne! Bez dodatku powietrza jałowego!
+Auto enable based on CLT	Automatyczne włączenie wg CLT
+Auto enable based on TPS/PPS	Automatyczne włączenie wg TPS/PPS
+Maximum TPS/PPS  (0 to disable)	Maksymalny TPS/PPS (0 = wyłącz)
+MAX should always be ((number_of_cylinders/2) * X) +/- 1, X is multiplier to give more variations of patterns	MAKS powinno być ((liczba_cylindrów/2) * X) +/- 1, X to mnożnik dający więcej wzorów
+if max is multiple of n_cylinders, then pattern will not shift as expected	jeśli maks jest wielokrotnością liczby cylindrów, wzór nie będzie się przesuwał
+for 4 cyl, start max=5, adder=1, for 6 cyl, max=7 adder=1	dla 4 cyl: maks=5, dodatek=1; dla 6 cyl: maks=7, dodatek=1
+offset works only in new rotational idle logic	przesunięcie działa tylko w nowej logice rotacyjnych jałowych
+Accumulator Max 1	Maks. akumulatora 1
+Accumulator Adder 1	Dodatek akumulatora 1
+Accumulator Offset 1	Przesunięcie akumulatora 1
+Accumulator Max 2	Maks. akumulatora 2
+Accumulator Adder 2	Dodatek akumulatora 2
+Accumulator Offset 2	Przesunięcie akumulatora 2
+Accumulator Max 3	Maks. akumulatora 3
+Accumulator Adder 3	Dodatek akumulatora 3
+Accumulator Offset 3	Przesunięcie akumulatora 3
+Test Check Engine	Test kontrolki Check Engine
