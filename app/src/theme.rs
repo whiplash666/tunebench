@@ -1,4 +1,5 @@
-//! The dark look of the menu rows: big buttons with drawn icons, and the tabs.
+//! The classic dark look: black and charcoal with ivory lettering and brass
+//! accents, bevelled menu buttons with drawn icons, and the tabs.
 
 use crate::lang::tr;
 use eframe::egui::{
@@ -7,15 +8,16 @@ use eframe::egui::{
 };
 use std::f32::consts::TAU;
 
-pub const PANEL: Color32 = Color32::from_rgb(38, 39, 42);
-pub const TEXT: Color32 = Color32::from_rgb(232, 233, 236);
+pub const PANEL: Color32 = Color32::from_rgb(22, 22, 23);
+pub const TEXT: Color32 = Color32::from_rgb(226, 220, 204);
 /// Behind the gauges.
-pub const DESK: Color32 = Color32::from_rgb(60, 60, 60);
-const BUTTON: Color32 = Color32::from_rgb(52, 55, 60);
-const BUTTON_HOT: Color32 = Color32::from_rgb(66, 82, 108);
-const EDGE: Color32 = Color32::from_rgb(92, 98, 108);
-const ACCENT: Color32 = Color32::from_rgb(110, 170, 240);
-const WARM: Color32 = Color32::from_rgb(240, 170, 70);
+pub const DESK: Color32 = Color32::from_rgb(12, 12, 13);
+const BUTTON: Color32 = Color32::from_rgb(38, 37, 35);
+const BUTTON_HOT: Color32 = Color32::from_rgb(64, 54, 36);
+const PRESSED: Color32 = Color32::from_rgb(84, 66, 34);
+const EDGE: Color32 = Color32::from_rgb(78, 72, 60);
+const ACCENT: Color32 = Color32::from_rgb(196, 160, 92);
+const WARM: Color32 = Color32::from_rgb(208, 112, 52);
 const BUTTON_HEIGHT: f32 = 30.0;
 
 pub fn apply(ctx: &egui::Context) {
@@ -24,9 +26,22 @@ pub fn apply(ctx: &egui::Context) {
         s.spacing.button_padding = vec2(8.0, 4.0);
         s.spacing.item_spacing = vec2(7.0, 5.0);
         s.visuals.panel_fill = PANEL;
-        s.visuals.window_fill = Color32::from_rgb(44, 46, 50);
+        s.visuals.window_fill = Color32::from_rgb(30, 29, 28);
+        s.visuals.window_stroke.color = EDGE;
+        s.visuals.extreme_bg_color = Color32::from_rgb(12, 12, 13);
+        s.visuals.selection.bg_fill = PRESSED;
+        s.visuals.selection.stroke.color = TEXT;
+        s.visuals.hyperlink_color = ACCENT;
+        s.visuals.widgets.inactive.weak_bg_fill = BUTTON;
+        s.visuals.widgets.inactive.bg_fill = Color32::from_rgb(48, 46, 42);
+        s.visuals.widgets.hovered.weak_bg_fill = BUTTON_HOT;
+        s.visuals.widgets.hovered.bg_fill = BUTTON_HOT;
+        s.visuals.widgets.hovered.bg_stroke.color = ACCENT;
+        s.visuals.widgets.active.weak_bg_fill = PRESSED;
+        s.visuals.widgets.active.bg_fill = PRESSED;
+        s.visuals.widgets.open.weak_bg_fill = BUTTON_HOT;
         // Menu and label text bright enough to read at a glance.
-        s.visuals.widgets.noninteractive.fg_stroke.color = Color32::from_rgb(195, 198, 204);
+        s.visuals.widgets.noninteractive.fg_stroke.color = Color32::from_rgb(188, 182, 168);
         s.visuals.widgets.inactive.fg_stroke.color = TEXT;
     });
 }
@@ -96,7 +111,7 @@ fn icon(p: &Painter, c: Pos2, r: f32, which: Icon) {
     let line = |a: Pos2, b: Pos2, w: f32, colour: Color32| {
         p.line_segment([a, b], Stroke::new(w * r, colour));
     };
-    let pale = Color32::from_rgb(190, 196, 206);
+    let pale = Color32::from_rgb(182, 176, 160);
     match which {
         Icon::Gear => gear(p, c, r, pale),
         Icon::Gears => {
@@ -143,7 +158,7 @@ fn icon(p: &Painter, c: Pos2, r: f32, which: Icon) {
         }
         Icon::Board => {
             let body = Rect::from_center_size(c, vec2(r * 1.8, r * 1.3));
-            p.rect_filled(body, 2.0, Color32::from_rgb(70, 150, 90));
+            p.rect_filled(body, 2.0, Color32::from_rgb(92, 118, 82));
             p.rect_filled(Rect::from_center_size(at(-0.2, 0.0), vec2(r * 0.7, r * 0.6)), 1.0, PANEL);
             for x in [0.45, 0.7] {
                 line(at(x, -0.4), at(x, 0.4), 0.1, pale);
@@ -156,6 +171,28 @@ fn icon(p: &Painter, c: Pos2, r: f32, which: Icon) {
     }
 }
 
+/// A raised face: lighter at the top, with a thin highlight and a dark edge.
+fn bevel(p: &Painter, rect: Rect, fill: Color32, edge: Color32) {
+    let shade = |by: i16| {
+        let lift = |c: u8| (i16::from(c) + by).clamp(0, 255) as u8;
+        Color32::from_rgb(lift(fill.r()), lift(fill.g()), lift(fill.b()))
+    };
+    let mut mesh = egui::Mesh::default();
+    for (corner, colour) in [
+        (rect.left_top(), shade(14)),
+        (rect.right_top(), shade(14)),
+        (rect.right_bottom(), shade(-10)),
+        (rect.left_bottom(), shade(-10)),
+    ] {
+        mesh.colored_vertex(corner, colour);
+    }
+    mesh.add_triangle(0, 1, 2);
+    mesh.add_triangle(0, 2, 3);
+    p.add(Shape::mesh(mesh));
+    p.line_segment([rect.left_top() + vec2(1.0, 1.5), rect.right_top() + vec2(-1.0, 1.5)], Stroke::new(1.0, shade(34)));
+    p.rect_stroke(rect, 2.0, Stroke::new(1.0, edge), StrokeKind::Inside);
+}
+
 /// How wide a button needs to be to show its icon and name.
 pub fn button_width(p: &Painter, label: &str) -> f32 {
     p.layout_no_wrap(tr(label).to_owned(), FontId::proportional(13.0), TEXT).size().x + 38.0
@@ -166,8 +203,7 @@ pub fn big_button(ui: &mut egui::Ui, width: f32, which: Icon, label: &str) -> Re
     let (rect, resp) = ui.allocate_exact_size(vec2(width, BUTTON_HEIGHT), Sense::click());
     let hot = resp.hovered() || egui::Popup::is_id_open(ui.ctx(), egui::Popup::default_response_id(&resp));
     let p = ui.painter();
-    p.rect_filled(rect, 3.0, if hot { BUTTON_HOT } else { BUTTON });
-    p.rect_stroke(rect, 3.0, Stroke::new(1.0, EDGE), StrokeKind::Inside);
+    bevel(p, rect, if hot { BUTTON_HOT } else { BUTTON }, if hot { ACCENT } else { EDGE });
     let label = tr(label);
     let text = p.layout_no_wrap(label.to_owned(), FontId::proportional(13.0), TEXT);
     let all = text.size().x + 26.0;
@@ -217,13 +253,13 @@ pub fn tab(ui: &mut egui::Ui, label: &str, selected: bool) -> Response {
     let (rect, resp) = ui.allocate_exact_size(vec2(text.size().x + 20.0, 22.0), Sense::click());
     let p = ui.painter();
     let fill = if selected {
-        Color32::from_rgb(56, 84, 122)
+        PRESSED
     } else if resp.hovered() {
         BUTTON_HOT
     } else {
         BUTTON
     };
-    let round = CornerRadius { nw: 5, ne: 5, sw: 0, se: 0 };
+    let round = CornerRadius { nw: 2, ne: 2, sw: 0, se: 0 };
     p.rect_filled(rect, round, fill);
     p.rect_stroke(rect, round, Stroke::new(1.0, if selected { ACCENT } else { EDGE }), StrokeKind::Inside);
     p.galley(rect.center() - text.size() / 2.0, text, TEXT);
@@ -241,12 +277,11 @@ pub fn save_button(ui: &mut egui::Ui, unsaved: bool) -> Response {
     let fill = if resp.hovered() {
         BUTTON_HOT
     } else if unsaved {
-        Color32::from_rgb(56, 84, 122)
+        PRESSED
     } else {
         BUTTON
     };
-    p.rect_filled(rect, 4.0, fill);
-    p.rect_stroke(rect, 4.0, Stroke::new(1.0, if unsaved { ACCENT } else { EDGE }), StrokeKind::Inside);
+    bevel(p, rect, fill, if unsaved { ACCENT } else { EDGE });
 
     // A floppy disk: the body, its shutter at the top and its label below.
     let disk = Rect::from_center_size(pos2(rect.left() + 15.0, rect.center().y), vec2(14.0, 14.0));
@@ -265,10 +300,9 @@ pub fn save_button(ui: &mut egui::Ui, unsaved: bool) -> Response {
 pub fn connection_button(ui: &mut egui::Ui, on: bool) -> Response {
     let (rect, resp) = ui.allocate_exact_size(vec2(30.0, 22.0), Sense::click());
     let p = ui.painter();
-    p.rect_filled(rect, 3.0, BUTTON);
-    p.rect_stroke(rect, 3.0, Stroke::new(1.0, EDGE), StrokeKind::Inside);
+    bevel(p, rect, BUTTON, EDGE);
     let c = rect.center();
-    let colour = if on { Color32::from_rgb(90, 210, 110) } else { Color32::from_rgb(225, 70, 60) };
+    let colour = if on { Color32::from_rgb(86, 160, 84) } else { Color32::from_rgb(178, 52, 40) };
     p.circle_filled(c, 7.0, colour);
     if on {
         p.add(Shape::line(vec![c + vec2(-3.5, 0.0), c + vec2(-1.0, 3.0), c + vec2(4.0, -3.0)], Stroke::new(2.0, PANEL)));

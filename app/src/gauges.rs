@@ -136,34 +136,45 @@ pub fn draw(p: &Painter, rect: Rect, dial: &Dial, value: Option<f32>, needle: Op
     let span = (dial.max - dial.min).max(1e-6);
     let [low_danger, low_warn, high_warn, high_danger] = dial.zones;
 
-    // Grey rim, white face. Only a value past the high danger mark colours it.
+    // Chrome ring, black face, as on a classic instrument. Only a value past
+    // the high danger mark colours the face.
     let face_r = r * (1.0 - 2.0 * BEZEL);
-    p.circle_filled(c, r, Color32::from_gray(122));
-    p.circle_stroke(c, r * 0.945, Stroke::new(r * 0.035, Color32::from_gray(168)));
+    p.circle_filled(c, r, Color32::from_gray(34));
+    // The ring catches the light from above: bright at the top, dim below.
+    let ring = r * (1.0 - BEZEL * 0.9);
+    for i in 0..72 {
+        let a0 = 2.0 * PI * i as f32 / 72.0;
+        let a1 = 2.0 * PI * (i + 1) as f32 / 72.0;
+        let light = (-(a0 + 0.6).sin()).abs().powi(2) * 0.55 + (1.0 - a0.sin()) * 0.22;
+        let grey = (62.0 + 130.0 * light.clamp(0.0, 1.0)) as u8;
+        let colour = Color32::from_rgb(grey, grey, grey.saturating_sub(5));
+        p.line_segment([polar(c, ring, a0), polar(c, ring, a1)], Stroke::new(r * BEZEL * 1.1, colour));
+    }
     let over = online && value.is_some_and(|v| v > high_danger);
-    let face = if over { Color32::from_rgb(255, 0, 0) } else { Color32::WHITE };
+    let face = if over { Color32::from_rgb(120, 16, 12) } else { Color32::from_rgb(16, 16, 17) };
     p.circle_filled(c, face_r, face);
-    for (i, shade) in [60u8, 38, 22, 12, 5].into_iter().enumerate() {
+    for (i, shade) in [150u8, 100, 60, 34, 16].into_iter().enumerate() {
         let inset = r * 0.016 * (i as f32 + 0.5);
         p.circle_stroke(c, face_r - inset, Stroke::new(r * 0.017, Color32::from_black_alpha(shade)));
     }
-    p.circle_stroke(c, face_r, Stroke::new(r * 0.02, Color32::from_gray(100)));
+    p.circle_stroke(c, face_r, Stroke::new(r * 0.014, Color32::from_gray(8)));
+    p.circle_stroke(c, r * 0.997, Stroke::new(r * 0.012, Color32::from_gray(10)));
 
     let angle = |v: f32| START + SWEEP * ((v - dial.min) / span).clamp(0.0, 1.0);
     let band = |from: f32, to: f32, colour: Color32| {
         let (from, to) = (from.max(dial.min), to.min(dial.max));
         if from < to {
-            arc(p, c, r * 0.795, angle(from), angle(to), Stroke::new(r * 0.066, colour));
+            arc(p, c, r * 0.815, angle(from), angle(to), Stroke::new(r * 0.04, colour));
         }
     };
-    let yellow = Color32::from_rgb(255, 255, 0);
-    let red = Color32::from_rgb(255, 0, 0);
+    let yellow = Color32::from_rgb(196, 148, 38);
+    let red = Color32::from_rgb(168, 34, 28);
     band(high_warn, high_danger, yellow);
     band(high_danger, dial.max, red);
     band(low_danger, low_warn, yellow);
     band(dial.min, low_danger, red);
 
-    let ink = Color32::BLACK;
+    let ink = Color32::from_rgb(232, 224, 202);
     let (labels, noughts) = numbers(dial.min, dial.max);
     let step = tick_step(f64::from(span)) as f32;
     let per = minor_per_major(rect.width().max(rect.height()));
@@ -240,18 +251,21 @@ pub fn draw(p: &Painter, rect: Rect, dial: &Dial, value: Option<f32>, needle: Op
             polar(c, -r * 0.16, a) - side * 0.6,
             polar(c, r * 0.3, a) - side,
         ];
-        p.add(Shape::convex_polygon(needle, Color32::from_rgb(222, 30, 36), Stroke::NONE));
+        p.add(Shape::convex_polygon(needle, Color32::from_rgb(226, 98, 30), Stroke::NONE));
     }
-    p.circle_filled(c, r * 0.128, Color32::from_gray(8));
+    // The hub cap.
+    p.circle_filled(c, r * 0.128, Color32::from_gray(30));
+    p.circle_stroke(c, r * 0.128, Stroke::new(r * 0.012, Color32::from_gray(96)));
+    p.circle_filled(c - vec2(r, r) * 0.03, r * 0.045, Color32::from_gray(58));
 }
 
 /// A colour as definition files name them.
 pub fn named(colour: &str) -> Color32 {
     match colour.to_ascii_lowercase().as_str() {
-        "white" => Color32::from_rgb(228, 228, 228),
-        "red" => Color32::from_rgb(225, 62, 52),
-        "yellow" => Color32::from_rgb(235, 215, 60),
-        "green" => Color32::from_rgb(80, 205, 90),
+        "white" => Color32::from_rgb(214, 208, 192),
+        "red" => Color32::from_rgb(168, 44, 34),
+        "yellow" => Color32::from_rgb(202, 162, 46),
+        "green" => Color32::from_rgb(74, 138, 72),
         "blue" => Color32::from_rgb(70, 110, 225),
         "cyan" => Color32::from_rgb(70, 210, 220),
         "magenta" => Color32::from_rgb(210, 80, 200),
@@ -302,16 +316,21 @@ pub fn lights(p: &Painter, area: Rect, lights: &[Light], online: bool) {
     let rows = light_rows(lights.len());
     let columns = lights.len().div_ceil(rows);
     let (w, h) = (area.width() / columns as f32, area.height() / rows as f32);
-    // An unknown state is grey; with nothing connected every light shows white
-    // and the whole cluster is shaded over it.
-    let unknown = if online { (Color32::from_gray(132), Color32::from_gray(34)) } else { (Color32::WHITE, Color32::BLACK) };
+    // A light that is off (white, in the definition's terms) stays dark, and
+    // one whose state is unknown is darker still.
+    let off = (Color32::from_rgb(30, 29, 27), Color32::from_rgb(150, 144, 130));
+    let unknown = if online { (Color32::from_gray(20), Color32::from_gray(92)) } else { off };
     let font = FontId::proportional((h * 0.66).clamp(9.0, 16.0));
     for (i, light) in lights.iter().enumerate() {
         let cell = Rect::from_min_size(area.min + vec2((i % columns) as f32 * w, (i / columns) as f32 * h), vec2(w, h))
             .shrink(1.0);
-        let (back, ink) = light.colours.unwrap_or(unknown);
+        let (back, ink) = match light.colours {
+            Some((back, _)) if back == named("white") => off,
+            Some(colours) => colours,
+            None => unknown,
+        };
         p.rect_filled(cell, 1.0, back);
-        p.rect_stroke(cell, 1.0, Stroke::new(1.0, Color32::from_rgb(85, 85, 85)), StrokeKind::Inside);
+        p.rect_stroke(cell, 1.0, Stroke::new(1.0, Color32::from_rgb(70, 66, 56)), StrokeKind::Inside);
         let text = tr(&light.text);
         let wide = p.layout_no_wrap(text.to_string(), font.clone(), ink).size().x;
         let size = (font.size * ((cell.width() - 4.0) / wide.max(1.0)).min(1.0)).max(8.0);
